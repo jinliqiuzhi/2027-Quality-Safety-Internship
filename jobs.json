@@ -1,0 +1,4160 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1214940,
+      "title": "质量体系助理工程师实习生（2027届）(J10542)",
+      "company": "深圳市章阁仪器有限公司",
+      "brand": "深圳市章阁仪器",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://swaysure.zhiye.com/intern/detail?jobAdId=88d10d8d-4638-4274-9531-524a47b95a5c",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "体系工程师",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "集成电路设计与集成系统"
+      ],
+      "graduation_requirement": "质量体系助理工程师实习生（2027届）(J10542)\n集成电路、电子类、质量工程等相关专业，大专及以上在校生优先；",
+      "major_requirement": "集成电路、电子类、质量工程等相关专业，大专及以上在校生优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "文档管理软件",
+        "文字表达",
+        "组织能力"
+      ],
+      "posted_at": "2026-12-17T05:17:21",
+      "first_seen_at": "2026-12-17T22:10:21.653424",
+      "last_seen_at": "2026-12-17T22:11:18.004551"
+    },
+    {
+      "id": 1213296,
+      "title": "Supplier Quality Intern",
+      "company": "Cummins",
+      "brand": "Cummins",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1007/job/2443888",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Current university student with proficiency in Thai and good English communication skills.",
+      "major_requirement": "A background in Mechanical Engineering, Electronics, or other STEM-related fields is preferred but not required.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Thai",
+        "English communication skills",
+        "mechanical or industrial, or commercial related basic knowledge"
+      ],
+      "posted_at": "2026-12-16T23:42:10",
+      "first_seen_at": "2026-12-17T19:10:40.059526",
+      "last_seen_at": "2026-12-17T19:13:08.470112"
+    },
+    {
+      "id": 1213589,
+      "title": "硅后验证实习生",
+      "company": "Momenta",
+      "brand": "Momenta",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4AUmO44DI9Eo1PVL4T2sRNL1.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://momenta.jobs.feishu.cn/campus/position/7720095432999323913/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "211本科及以上学历，电子，通信，计算机等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "有过电子设计/嵌入式软件实习经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "模电、数电、电路基础",
+        "PLL接口",
+        "I2C/SPI等中低速接口",
+        "示波器、万用表、程控电源等设备",
+        "EDA工具进行电路设计（如Cadence）",
+        "编程能力",
+        "python 或 C",
+        "阅读英文文档"
+      ],
+      "posted_at": "2026-12-16T18:38:47.759000",
+      "first_seen_at": "2026-12-17T19:19:39.756672",
+      "last_seen_at": "2026-12-17T19:20:41.708700"
+    },
+    {
+      "id": 1213888,
+      "title": "Reliability Engineer Intern",
+      "company": "Apple",
+      "brand": "Apple",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3O6UgsH5Rhl4D3A1np5Ylv.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://jobs.apple.com/zh-cn/details/200697655/reliability-engineer-intern",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "可靠度工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "BS in Engineering (Mechanical, Electrical, Reliability, Materials, Optical, Industrial or similar)",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "statistical and data analytics skills",
+        "reliability testing",
+        "failure analysis",
+        "English and Chinese"
+      ],
+      "posted_at": "2026-12-16T17:10:27.930000",
+      "first_seen_at": "2026-12-17T19:28:20.613668",
+      "last_seen_at": "2026-12-17T19:30:22.825380"
+    },
+    {
+      "id": 1214204,
+      "title": "QA文件管理实习生",
+      "company": "BioNTech",
+      "brand": "BioNTech",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AXyW21hGSgczDTpJ21LVrI.png",
+      "company_tags": [],
+      "url": "https://jobs.biontech.com/job/Nantong-QA%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86%E5%AE%9E%E4%B9%A0%E7%94%9F-JS-226000/1467053133",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "体系工程师",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "药学",
+        "管理学",
+        "质量管理工程"
+      ],
+      "graduation_requirement": "大专或以上学历在读；",
+      "major_requirement": "药学、生物、化学、质量管理或文档管理等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Microsoft Word、Excel 和 PowerPoint 等办公软件",
+        "清晰、规范地编写和整理文件"
+      ],
+      "posted_at": "2026-12-16T16:00:00",
+      "first_seen_at": "2026-12-17T19:51:31.746396",
+      "last_seen_at": "2026-12-17T19:53:26.842867"
+    },
+    {
+      "id": 1211272,
+      "title": "来料质量实习生",
+      "company": "禾赛",
+      "brand": "禾赛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4F1IKu1E5xZG14PncM1LBwjQ.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://kwh0jtf778.jobs.feishu.cn/229043/position/7719802005695252772/detail",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "机械类",
+        "机械工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历与专业：本科及以上学历，机械、仪器仪表、汽车、光学等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "公差配合知识",
+        "工程图纸阅读能力",
+        "CAD设计能力",
+        "质量管理工具（包括但不限于SPC、MSA、8D等）",
+        "计量法律法规或相关知识"
+      ],
+      "posted_at": "2026-12-15T23:41:10.215000",
+      "first_seen_at": "2026-12-16T19:15:45.315966",
+      "last_seen_at": "2026-12-17T19:15:38.562406"
+    },
+    {
+      "id": 1211827,
+      "title": "QA intern 质量实习生",
+      "company": "Roche",
+      "brand": "Roche",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.roche.com/global/en/job/ROCHGLOBAL202612132504EXTERNALENGLOBAL/QA-intern-质量实习生",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "体系工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "生物工程",
+        "生物制药",
+        "药学"
+      ],
+      "graduation_requirement": "学历背景： 药学、生物制药、化学、生物工程或相关理工科专业，本科及以上学历在读（研究生优先）。",
+      "major_requirement": "药学、生物制药、化学、生物工程或相关理工科专业，本科及以上学历在读（研究生优先）。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "制药行业基本法规",
+        "Microsoft Office 办公软件",
+        "Excel 数据处理",
+        "Word 文档排版",
+        "英语读写能力"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:52:58.716317",
+      "last_seen_at": "2026-12-17T20:20:40.444152"
+    },
+    {
+      "id": 1210215,
+      "title": "硬件测试实习生(J14432)",
+      "company": "广和通",
+      "brand": "广和通",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1X85U8vS6RV24rzTX4D23aW.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://fibocom.zhiye.com/social/detail?jobAdId=e0d1f4e4-97a9-46fc-9e37-9b7f4692c6e0",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "通信工程",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "通信、电子、计算机等相关专业，统招本科及以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 3000,
+      "salary_max": 4500,
+      "skills": [
+        "移动通信发展史",
+        "无线综测仪（CMW500/MT8000/MT8821C/E7515B/SP9500）、烙铁及示波器等工作相关设备",
+        "硬件测试工作流程",
+        "问题判定标准",
+        "JIRA提单流程",
+        "测试测量软件的使用",
+        "CMWrun",
+        "UCTS",
+        "Hardware Test",
+        "产品测试脚本的编译",
+        "搭建测试环境",
+        "看懂英文材料"
+      ],
+      "posted_at": "2026-12-15T09:49:44",
+      "first_seen_at": "2026-12-15T20:50:21.504749",
+      "last_seen_at": "2026-12-17T20:28:42.411565"
+    },
+    {
+      "id": 1210866,
+      "title": "取样员（中原区品保部河南品保课）(J36594)",
+      "company": "河南统一企业有限公司",
+      "brand": "河南统一企业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3U6zGg2Hy2sY1eECazEMACG.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://uni-president.zhiye.com/intern/detail?jobAdId=158b1758-7cb3-425f-adfa-49203e4f8132",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": ""
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "食品安全与检测"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，食品相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 100,
+      "skills": [
+        "食品行业特征",
+        "竞品产品动态",
+        "食品微生物基础知识",
+        "食品生产工艺基础",
+        "食品检测知识",
+        "统计学基础知识",
+        "问题解析基础知识",
+        "基础电脑操作技能",
+        "OFFICE办公软件使用技能",
+        "食品感官检验",
+        "食品理化分析",
+        "食品微生物学",
+        "食品相关检验方法",
+        "相关原料异常分析"
+      ],
+      "posted_at": "2026-12-15T05:03:39",
+      "first_seen_at": "2026-12-15T22:14:19.487604",
+      "last_seen_at": "2026-12-17T22:06:20.392203"
+    },
+    {
+      "id": 1208246,
+      "title": "安全岗-实习(J10901)",
+      "company": "柏诚股份",
+      "brand": "柏诚股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19mr3t4eMx1aTc9oPs9qMe.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://jsboth.zhiye.com/intern/detail?jobAdId=77d89298-fe26-4e19-a6d2-7d1b39bb6d4f",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "生产安全员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "安全工程"
+      ],
+      "graduation_requirement": "27/28届安全工程相关专业在读学生，可连续实习6个月以上",
+      "major_requirement": "27/28届安全工程相关专业在读学生，可连续实习6个月以上",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-14T08:44:30",
+      "first_seen_at": "2026-12-14T21:38:43.256026",
+      "last_seen_at": "2026-12-17T21:28:45.667676"
+    },
+    {
+      "id": 1207015,
+      "title": "质量检测实习生9327",
+      "company": "健合集团",
+      "brand": "健合集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hhgroup/164490#/job/67c7457f-b96f-4076-88ae-c4f5e4a4beb1",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "食品质量与安全",
+        "药学"
+      ],
+      "graduation_requirement": "在校大三，大四或研究生，食品、药学、生化或相关专业。",
+      "major_requirement": "食品、药学、生化或相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "理化检验原理和技术",
+        "质量体系",
+        "相关国家法律法规和行业标准",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-14T05:59:30",
+      "first_seen_at": "2026-12-14T19:41:41.093924",
+      "last_seen_at": "2026-12-17T19:39:03.908577"
+    },
+    {
+      "id": 1208090,
+      "title": "质量技术员实习生",
+      "company": "法雷奥新能源汽车（深圳）有限公司",
+      "brand": "法雷奥新能源汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=7229",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "自动化",
+        "工业工程",
+        "质量管理工程"
+      ],
+      "graduation_requirement": "学历专业：大专及以上学历在读，机械、电子、自动化、工业工程、质量管理等理工科相关专业优先。",
+      "major_requirement": "学历专业：大专及以上学历在读，机械、电子、自动化、工业工程、质量管理等理工科相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "现场动手能力"
+      ],
+      "posted_at": "2026-12-14T03:07:00",
+      "first_seen_at": "2026-12-14T21:20:51.041293",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1208087,
+      "title": "项目质量实习生",
+      "company": "法雷奥新能源汽车（深圳）有限公司",
+      "brand": "法雷奥新能源汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=6928",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "汽车质量工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械工程",
+        "电子信息类",
+        "自动化",
+        "工业工程"
+      ],
+      "graduation_requirement": "2027年应届毕业生，工业工程、机械工程、自动化、电子信息或质量工程等理工科相关专业优先",
+      "major_requirement": "2027年应届毕业生，工业工程、机械工程、自动化、电子信息或质量工程等理工科相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级及以上",
+        "阅读英文技术文档及进行日常邮件沟通",
+        "数据分析能力",
+        "Excel操作技能",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-14T03:07:00",
+      "first_seen_at": "2026-12-14T21:20:51.041293",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1208085,
+      "title": "测试技术员实习生",
+      "company": "法雷奥新能源汽车（深圳）有限公司",
+      "brand": "法雷奥新能源汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=6683",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息工程",
+        "自动化"
+      ],
+      "graduation_requirement": "学历专业：大专及以上学历在读，电子、自动化或相关专业优先。",
+      "major_requirement": "大专及以上学历在读，电子、自动化或相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电子电气基本常识",
+        "常规电子元器件、测量仪器及结构件",
+        "高压电安全常识（800V/200A）",
+        "电子线路图及测试原理",
+        "动手能力",
+        "现场分析及解决问题的能力"
+      ],
+      "posted_at": "2026-12-14T03:07:00",
+      "first_seen_at": "2026-12-14T21:20:51.041293",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1208083,
+      "title": "项目质量实习生",
+      "company": "法雷奥汽车内部控制（深圳）有限公司",
+      "brand": "法雷奥汽车内部控制",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/257yZs2GjUcC3RWxBR4FQxeQ.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=5239",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械工程",
+        "电子信息类"
+      ],
+      "graduation_requirement": "大三、研一研二在读，电子信息、机械工程、汽车工程等理工科专业",
+      "major_requirement": "大三、研一研二在读，电子信息、机械工程、汽车工程等理工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级及以上",
+        "听读写良好",
+        "数据分析能力",
+        "Excel操作技能"
+      ],
+      "posted_at": "2026-12-14T03:05:00",
+      "first_seen_at": "2026-12-14T21:20:51.041293",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1206543,
+      "title": "工程测试实习生（存算与AI） - 芯片研发",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7719046528383617333/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "测控技术与仪器",
+        "通信工程",
+        "微电子科学与工程",
+        "自动化"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n硕士及以上学位在读，电子、微电子、通信、自动化、测控等相关专业优先；",
+      "major_requirement": "电子、微电子、通信、自动化、测控等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电路基础",
+        "原理图",
+        "示波器、逻辑分析仪等常用仪器",
+        "Python（或C/LabVIEW）写脚本"
+      ],
+      "posted_at": "2026-12-13T22:43:42.562000",
+      "first_seen_at": "2026-12-14T19:15:38.790196",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1206629,
+      "title": "整车功能测试工程师-实习-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7718994074468321577/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息工程",
+        "自动化",
+        "软件工程"
+      ],
+      "graduation_requirement": "整车功能测试工程师-实习-2027届\n大学本科及以上学历（含学位），并当前处于在读状态",
+      "major_requirement": "电气工程、自动化、机电一体化、车辆工程、电子或软件专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程语言（如Python，C/C++等）",
+        "AI项目经验"
+      ],
+      "posted_at": "2026-12-13T19:20:06.001000",
+      "first_seen_at": "2026-12-14T19:19:35.940417",
+      "last_seen_at": "2026-12-17T19:18:58.724229"
+    },
+    {
+      "id": 1206627,
+      "title": "整车功能测试工程师-实习-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7718994154944399652/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工学",
+        "车辆工程",
+        "自动化",
+        "软件工程"
+      ],
+      "graduation_requirement": "整车功能测试工程师-实习-2027届\n大学本科及以上学历（含学位），并当前处于在读状态，电气工程、自动化、机电一体化、车辆工程、电子或软件专业；",
+      "major_requirement": "大学本科及以上学历（含学位），并当前处于在读状态，电气工程、自动化、机电一体化、车辆工程、电子或软件专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程语言（如Python，C/C++等）",
+        "AI项目经验"
+      ],
+      "posted_at": "2026-12-13T19:19:58.284000",
+      "first_seen_at": "2026-12-14T19:19:35.940417",
+      "last_seen_at": "2026-12-17T19:18:58.724229"
+    },
+    {
+      "id": 1208235,
+      "title": "实习生，安全服务Intern, Safety Services",
+      "company": "华特迪士尼",
+      "brand": "华特迪士尼",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://chinajobs.disneycareers.cn/en/job/shanghai/%e5%ae%9e%e4%b9%a0%e7%94%9f-%e5%ae%89%e5%85%a8%e6%9c%8d%e5%8a%a1intern-safety-services/37498/104587093968",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "生产安全员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "机械工程",
+        "安全工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "拥有安全工程、机械工程、电气工程或相关工学专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英文听说读写流利"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T21:36:20.082887",
+      "last_seen_at": "2026-12-17T21:04:21.888004"
+    },
+    {
+      "id": 1208062,
+      "title": "品控 / 质检员（食品方向）",
+      "company": "成都百兴世纪人力资源管理有限公司",
+      "brand": "成都百兴世纪人力资源管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231371564598170804",
+      "status": "open",
+      "cities": [
+        "遂宁"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "遂宁"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "机械类",
+        "机电技术教育",
+        "食品科学与工程类",
+        "食品质量与安全"
+      ],
+      "graduation_requirement": "在校生",
+      "major_requirement": "食品、生物化工、机械、机电等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4500,
+      "salary_max": 6000,
+      "skills": [
+        "检验标准",
+        "健康证"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T21:16:20.923644",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1207301,
+      "title": "QC Intern",
+      "company": "GE HEALTHCARE",
+      "brand": "GE HEALTHCARE",
+      "company_logo_url": "https://latam.gehealthcare.com/etc.clientlibs/gehealthcare/clientlibs/clientlib-site/resources/favicons/favicon.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051096EXTERNALENGLOBAL/QC-Intern",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "cGMP requirements that are applicable to QC Laboratory"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T20:07:36.680165",
+      "last_seen_at": "2026-12-17T20:21:01.786904"
+    },
+    {
+      "id": 1206463,
+      "title": "Measurement Engineer Intern, OCS Shanghai",
+      "company": "Corning",
+      "brand": "Corning",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://corningjobs.corning.com/job/Shanghai-Measurement-Engineer-Intern%2C-OCS-Shanghai-SH-201807/1458234200",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Currently enrolled in a master's degree (postgraduate student) in Measurement and Control Technology / Instrumentation Science and Technology, Optical Engineering / Optoelectronic Information Science and Engineering or Precision Engineering.",
+      "major_requirement": "Currently enrolled in a master's degree (postgraduate student) in Measurement and Control Technology / Instrumentation Science and Technology, Optical Engineering / Optoelectronic Information Science and Engineering or Precision Engineering.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "measurement principles",
+        "engineering mathematics",
+        "statistics",
+        "experimental methods",
+        "data analysis",
+        "technical documents and engineering drawings",
+        "analytical/problem-solving skills",
+        "written and verbal communication skills in Chinese",
+        "workable English for reading technical materials and sharing findings"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T19:08:54.305449",
+      "last_seen_at": "2026-12-17T19:42:37.871932"
+    },
+    {
+      "id": 1203790,
+      "title": "2027 Global Internship Program-Testing Center(J24586)",
+      "company": "金风科技",
+      "brand": "金风科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EE97A1CYqgn1Ngto01Af4xG.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://goldwind.zhiye.com/intern/detail?jobAdId=5eeb1f91-624d-48e1-81af-c5bb8560fe35",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "材料类",
+        "能源动力类",
+        "电气类",
+        "自动化"
+      ],
+      "graduation_requirement": "2027 Global Internship Program-Testing Center(J24586)",
+      "major_requirement": "本科及以上在读，机械、电气、自动化、能源动力、材料相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "MATLAB / Python / Origin / Excel 任一数据处理工具"
+      ],
+      "posted_at": "2026-12-11T03:35:56",
+      "first_seen_at": "2026-12-11T17:42:57.948189",
+      "last_seen_at": "2026-12-17T20:42:21.256018"
+    },
+    {
+      "id": 1205082,
+      "title": "硬件维护工程师",
+      "company": "超聚变",
+      "brand": "超聚变",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://career.xfusion.com/OfficialPortal#/postDetail?mainPostId=0&postType=3&postId=6897",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "失效分析工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": null,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T20:52:13.989904",
+      "last_seen_at": "2026-12-17T20:33:00.989286"
+    },
+    {
+      "id": 1203988,
+      "title": "Testing Engineer Intern",
+      "company": "Corning",
+      "brand": "Corning",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://corningjobs.corning.com/job/Shanghai-Testing-Engineer-Intern-SH-201807/1457857300",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "Major: Optical Engineering, Electronics, Measurement & Instrumentation, or related fields.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "optical measurements (e.g., insertion loss, return loss)",
+        "experimental methods",
+        "basic statistics"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T19:02:28.911840",
+      "last_seen_at": "2026-12-17T19:42:37.871932"
+    },
+    {
+      "id": 1205734,
+      "title": "研发测试实习生",
+      "company": "立讯技术",
+      "brand": "立讯技术",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://luxshare-tech.zhiye.com/intern/detail?jobAdId=cdd1b8f1-7264-4a28-9249-ee14cdb89eb0",
+      "status": "open",
+      "cities": [
+        "东莞"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 5,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电子信息、通信工程、光电工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "5_plus",
+      "experience_requirement": "5年以上高速光模块硬件设计经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "高速电路设计",
+        "DSP/PIC/TIA/Driver/APD/EML等关键器件选型与外围电路设计",
+        "链路预算与功耗优化能力",
+        "原理图设计工具（OrCAD、Concept HDL等）",
+        "复杂系统级硬件架构设计能力",
+        "高速信号设计（PCIe、I2C、MDIO、SPI）",
+        "电源管理设计（DC-DC、LDO、PDN优化）",
+        "硬件调试与测试能力",
+        "示波器、误码仪、光谱仪、网络分析仪等设备",
+        "EVT/DVT测试与问题定位",
+        "EMC/EMI、ESD防护设计",
+        "产品认证（CE、FCC、RoHS）支持经验"
+      ],
+      "posted_at": "2026-12-10T08:46:36",
+      "first_seen_at": "2026-12-12T01:06:58.132269",
+      "last_seen_at": "2026-12-17T21:32:39.197437"
+    },
+    {
+      "id": 1205731,
+      "title": "硬件测试实习生",
+      "company": "立讯技术",
+      "brand": "立讯技术",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://luxshare-tech.zhiye.com/intern/detail?jobAdId=2388de43-4d87-441b-985d-69d7077c7f36",
+      "status": "open",
+      "cities": [
+        "东莞"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 3,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "通信工程",
+        "光电信息科学与工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "教育背景：光电、电子、通信等相关专业。研究生优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "3_5",
+      "experience_requirement": "3年以上光模块系统级测试与兼容性验证经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "光模块系统级兼容性测试",
+        "主流交换机/网卡平台（Juniper、Cisco、Arista、NVIDIA、Broadcom、Ruijie、H3C等）的兼容性要求与测试方法",
+        "IEEE 802.3、CMIS、SFF-8636等协议",
+        "协议一致性测试",
+        "互操作性测试",
+        "链路误码测试",
+        "系统级测试环境（交换机、光纤通道、流量仪）",
+        "复杂系统链路问题定位能力",
+        "测试自动化开发能力（Python、Tcl等）",
+        "兼容性测试自动化框架与回归测试体系"
+      ],
+      "posted_at": "2026-12-10T08:46:36",
+      "first_seen_at": "2026-12-12T01:06:58.132269",
+      "last_seen_at": "2026-12-17T21:32:39.197437"
+    },
+    {
+      "id": 1205736,
+      "title": "测试实习生",
+      "company": "立讯技术",
+      "brand": "立讯技术",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "foreign"
+      ],
+      "url": "https://luxshare-tech.zhiye.com/intern/detail?jobAdId=f264f427-824f-495d-8def-7d50891451f8",
+      "status": "open",
+      "cities": [
+        "东莞"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "机械类",
+        "材料类",
+        "高分子材料与工程",
+        "电子封装技术",
+        "自动化"
+      ],
+      "graduation_requirement": "2027届本科以上学历，机械类、材料类、机电一体化、高分子材料、电子封装、自动化等相关专业",
+      "major_requirement": "2027届本科以上学历，机械类、材料类、机电一体化、高分子材料、电子封装、自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语四/六级",
+        "英语读写能力",
+        "材料力学、流体力学或高分子材料基础",
+        "点胶与固化工艺原理",
+        "Office办公软件",
+        "工艺数据统计与分析能力"
+      ],
+      "posted_at": "2026-12-10T08:46:14",
+      "first_seen_at": "2026-12-12T01:06:58.132269",
+      "last_seen_at": "2026-12-17T21:32:39.197437"
+    },
+    {
+      "id": 1209346,
+      "title": "冬季实习-试验室认证支持（NLA）-实习生",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7717485027701213483/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "体系工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "工程管理",
+        "工业工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上，工业工程、车辆工程、项目管理/工程管理等相关理工科专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "甘特图",
+        "WBS",
+        "时间线",
+        "状态表",
+        "HOQ",
+        "思维导图",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-12-09T18:10:48.474000",
+      "first_seen_at": "2026-12-15T19:25:12.257816",
+      "last_seen_at": "2026-12-17T21:02:22.405639"
+    },
+    {
+      "id": 1209118,
+      "title": "冬季实习-试验室认证支持（NLA）-实习生",
+      "company": "蔚来",
+      "brand": "蔚来",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://nio.jobs.feishu.cn/campus/position/7717485027701213483/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "体系工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "工程管理",
+        "工业工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上，工业工程、车辆工程、项目管理/工程管理等相关理工科专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "跨部门沟通协调和团队协作的能力",
+        "项目管理工具（甘特图，WBS，时间线，状态表，HOQ,和思维导图等）",
+        "英文读写能力",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-09T18:10:48.474000",
+      "first_seen_at": "2026-12-15T19:24:12.027726",
+      "last_seen_at": "2026-12-17T21:02:36.784156"
+    },
+    {
+      "id": 1201766,
+      "title": "人防助理实习生",
+      "company": "上海建科检验检测认证有限公司",
+      "brand": "上海建科检验检测认证",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://xiaoyuan.zhaopin.com/job/CC710523380J40889982211",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "本科，人防相关或其它理工类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 1696,
+      "salary_max": 2610,
+      "skills": [
+        "计算机运用能力",
+        "OFFICE等基础办公软件"
+      ],
+      "posted_at": "2026-12-09T17:31:05.770000",
+      "first_seen_at": "2026-12-10T19:13:57.496489",
+      "last_seen_at": "2026-12-17T19:15:02.727396"
+    },
+    {
+      "id": 1200228,
+      "title": "实习生-电芯性能测试",
+      "company": "远景能源",
+      "brand": "远景能源",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://aesc-group.zhiye.com/campus/detail?jobAdId=55489522-eff5-4e9c-a051-7dd250374591",
+      "status": "open",
+      "cities": [
+        "沧州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "沧州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "在读学生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基本的锂电相关知识",
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-09T08:59:57",
+      "first_seen_at": "2026-12-09T20:28:37.685724",
+      "last_seen_at": "2026-12-17T19:24:44.540492"
+    },
+    {
+      "id": 1200230,
+      "title": "实习生-机理测试岗",
+      "company": "远景能源",
+      "brand": "远景能源",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://aesc-group.zhiye.com/campus/detail?jobAdId=8421e5d4-2dca-468f-ad95-a5d1857e85d4",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "可靠度工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "化学",
+        "机械类",
+        "材料类",
+        "新能源材料与器件"
+      ],
+      "graduation_requirement": "在读学生",
+      "major_requirement": "材料、化学或机械相关专业，对理化类测试感兴趣；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2000,
+      "salary_max": 4000,
+      "skills": [
+        "Excel、Word、PPT等处理软件",
+        "锂电池基本原理"
+      ],
+      "posted_at": "2026-12-09T08:56:27",
+      "first_seen_at": "2026-12-09T20:28:37.685724",
+      "last_seen_at": "2026-12-17T19:24:44.540492"
+    },
+    {
+      "id": 1200231,
+      "title": "实习生-机械振动测试",
+      "company": "远景能源",
+      "brand": "远景能源",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://aesc-group.zhiye.com/campus/detail?jobAdId=a6a8a9dd-574b-47a9-96d6-3ac65092880a",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "机械类"
+      ],
+      "graduation_requirement": "在读学生",
+      "major_requirement": "机械类相关专业，对机械类测试感兴趣；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2000,
+      "salary_max": 4000,
+      "skills": [
+        "Excel、Word、PPT等处理软件"
+      ],
+      "posted_at": "2026-12-09T08:53:23",
+      "first_seen_at": "2026-12-09T20:28:37.685724",
+      "last_seen_at": "2026-12-17T19:24:44.540492"
+    },
+    {
+      "id": 1200232,
+      "title": "实习生-安全测试及拆解管理",
+      "company": "远景能源",
+      "brand": "远景能源",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://aesc-group.zhiye.com/campus/detail?jobAdId=07ab051c-3f32-4d18-9a40-3a3a9a3d435f",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-09T08:31:33",
+      "first_seen_at": "2026-12-09T20:28:37.685724",
+      "last_seen_at": "2026-12-17T19:24:44.540492"
+    },
+    {
+      "id": 1199231,
+      "title": "商企-法规认证实习生",
+      "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
+      "brand": "东风汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/dfmc/182169#/job/4231f996-d9d5-4663-8e54-18371d98b37c",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "车辆工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "国内外2028届本科及以上学历毕业生",
+      "major_requirement": "计算机、车辆工程等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-09T08:01:13",
+      "first_seen_at": "2026-12-09T19:27:22.950929",
+      "last_seen_at": "2026-12-17T19:22:17.915618"
+    },
+    {
+      "id": 1201284,
+      "title": "质量实习生-诺唯赞2027校园招聘",
+      "company": "诺唯赞",
+      "brand": "诺唯赞",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/wKJ0z2dwfFs4EgpG43BAwB3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/vazyme/19898#/job/6975c036-3d8a-4721-905e-b8a257d3f12e",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": null,
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "医学",
+        "药学",
+        "中药学"
+      ],
+      "graduation_requirement": "质量实习生-诺唯赞2027校园招聘\n专科或本科在读",
+      "major_requirement": "生物、药学、中药学、医学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常规办公软件"
+      ],
+      "posted_at": "2026-12-09T02:47:56",
+      "first_seen_at": "2026-12-09T21:50:06.812354",
+      "last_seen_at": "2026-12-17T20:43:12.137724"
+    },
+    {
+      "id": 1197551,
+      "title": "实习生-电芯性能测试",
+      "company": "远景动力",
+      "brand": "远景动力",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/envisiongroup/43123#/job/f9e27c66-4010-4f97-9378-7b7e5bf0a013",
+      "status": "open",
+      "cities": [
+        "沧州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "沧州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基本的锂电相关知识",
+        "沟通能力",
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-07T09:08:29",
+      "first_seen_at": "2026-12-08T20:02:22.765619",
+      "last_seen_at": "2026-12-17T20:38:54.312468"
+    },
+    {
+      "id": 1194257,
+      "title": "实习生-电芯性能测试",
+      "company": "远景动力",
+      "brand": "远景动力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://envision-career.com/campus-recruitment/envisiongroup/43123#/job/f9e27c66-4010-4f97-9378-7b7e5bf0a013",
+      "status": "open",
+      "cities": [
+        "沧州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "沧州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "锂电相关知识",
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-07T09:08:29",
+      "first_seen_at": "2026-12-07T19:02:38.550738",
+      "last_seen_at": "2026-12-17T19:05:48.610984"
+    },
+    {
+      "id": 1197553,
+      "title": "实习生-安全测试及拆解管理",
+      "company": "远景动力",
+      "brand": "远景动力",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/envisiongroup/43123#/job/c02dc800-affc-43bc-87c4-39ff3a6bc851",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-07T08:51:01",
+      "first_seen_at": "2026-12-08T20:02:22.765619",
+      "last_seen_at": "2026-12-17T20:38:54.312468"
+    },
+    {
+      "id": 1194259,
+      "title": "实习生-安全测试及拆解管理",
+      "company": "远景动力",
+      "brand": "远景动力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://envision-career.com/campus-recruitment/envisiongroup/43123#/job/c02dc800-affc-43bc-87c4-39ff3a6bc851",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-07T08:51:01",
+      "first_seen_at": "2026-12-07T19:02:38.550738",
+      "last_seen_at": "2026-12-17T19:05:48.610984"
+    },
+    {
+      "id": 1197554,
+      "title": "实习生-机械振动测试",
+      "company": "远景动力",
+      "brand": "远景动力",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/envisiongroup/43123#/job/82fc9f51-04f3-4ad6-95b1-573c753d1592",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "机械类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "机械类相关专业，对机械类测试感兴趣；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "Word",
+        "PPT"
+      ],
+      "posted_at": "2026-12-07T08:50:11",
+      "first_seen_at": "2026-12-08T20:02:22.765619",
+      "last_seen_at": "2026-12-17T20:38:54.312468"
+    },
+    {
+      "id": 1197736,
+      "title": "170304-数字能源研发四部-硬件测试工程师（实习生）-西安",
+      "company": "中兴通讯",
+      "brand": "中兴通讯",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/recommendation-apply/zte/73988#/job/8b8600fc-89ff-468f-aeb1-d04444af3dd5",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-07T02:18:43",
+      "first_seen_at": "2026-12-08T20:16:08.099916",
+      "last_seen_at": "2026-12-17T21:17:41.268211"
+    },
+    {
+      "id": 1191832,
+      "title": "可靠性实习生（存算与AI） - 芯片研发",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7715331811525970229/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "可靠度工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "测控技术与仪器",
+        "电子科学与技术",
+        "微电子科学与工程",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、硕士及以上学位在读，微电子、集成电路、电子科学与技术、半导体物理与材料、自动化、测控、计算机等相关专业优先；",
+      "major_requirement": "硕士及以上学位在读，微电子、集成电路、电子科学与技术、半导体物理与材料、自动化、测控、计算机等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "半导体器件物理基础",
+        "MOSFET特性",
+        "Flash存储单元的编程/擦除与电荷保持机理",
+        "电路图与板级原理图",
+        "测试动手能力",
+        "Python或MATLAB处理与分析数据",
+        "基本统计方法",
+        "英文技术阅读能力"
+      ],
+      "posted_at": "2026-12-03T22:31:18.902000",
+      "first_seen_at": "2026-12-04T19:07:13.533825",
+      "last_seen_at": "2026-12-17T19:11:01.081552"
+    },
+    {
+      "id": 1191405,
+      "title": "硬件测试实习生",
+      "company": "卧安机器人",
+      "brand": "卧安机器人",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rvuop2Gk5jG3UXJrQJCLtK.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://woanhome.zhiye.com/intern/detail?jobAdId=ac23c35c-35a7-4f01-9abd-d2770cc7be59",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "统计学",
+        "工学",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "统计学、计算机、通讯、电子类相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-03T07:03:05",
+      "first_seen_at": "2026-12-03T19:45:16.383998",
+      "last_seen_at": "2026-12-13T22:26:28.148155"
+    },
+    {
+      "id": 1187030,
+      "title": "BNC供应商质量管理实习生",
+      "company": "健合",
+      "brand": "健合",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hhgroup/164490#/job/a6568934-196f-409b-a6c6-b66b7af8e413",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "食品质量与安全"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "食品相关专业优先，实习期间不需要进入生产车间",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel或其他数据分析软件",
+        "函数公式进行快速的数据处理"
+      ],
+      "posted_at": "2026-12-03T03:22:50",
+      "first_seen_at": "2026-12-03T17:16:42.041014",
+      "last_seen_at": "2026-12-17T19:39:03.908577"
+    },
+    {
+      "id": 1185061,
+      "title": "Intern",
+      "company": "UL Solutions",
+      "brand": "UL Solutions",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/cx_1/job/11631",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "理工科相关专业优先考虑",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电脑和办公软件基本操作"
+      ],
+      "posted_at": "2026-12-02T18:38:40",
+      "first_seen_at": "2026-12-03T16:16:54.719790",
+      "last_seen_at": "2026-12-17T19:15:14.732991"
+    },
+    {
+      "id": 1191386,
+      "title": "材料与失效分析助理工程师实习生（2027届）(J10558)",
+      "company": "深圳市章阁仪器有限公司",
+      "brand": "深圳市章阁仪器",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://swaysure.zhiye.com/intern/detail?jobAdId=f99f5769-d4db-4169-bfea-bc1f6ae8616f",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "失效分析工程师",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物理学类",
+        "材料类",
+        "材料物理",
+        "微电子科学与工程"
+      ],
+      "graduation_requirement": "材料与失效分析助理工程师实习生（2027届）",
+      "major_requirement": "物理、材料、微电子等相关理工科专业，大专及以上学历优先",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "FIB，TEM/EDS，纳米探针，SEM/EDS等机台的其中一种",
+        "失效分析流程及常用分析方法",
+        "英语读写能力",
+        "电子元器件的特性及失效模式"
+      ],
+      "posted_at": "2026-12-02T03:40:48",
+      "first_seen_at": "2026-12-03T19:43:00.757680",
+      "last_seen_at": "2026-12-17T22:10:21.653424"
+    },
+    {
+      "id": 1191382,
+      "title": "出货品质管理助理实习生（2027届）(J10492)",
+      "company": "深圳市章阁仪器有限公司",
+      "brand": "深圳市章阁仪器",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://swaysure.zhiye.com/intern/detail?jobAdId=d79ba84d-b591-438d-b54e-2012c6cea6bf",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物理学类",
+        "集成电路设计与集成系统"
+      ],
+      "graduation_requirement": "出货品质管理助理实习生（2027届）(J10492)",
+      "major_requirement": "大专及以上学历，集成电路/物理/电子/品质相关专业优先，熟悉电脑办公软件使用和简单的英语单词",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电脑办公软件使用",
+        "简单的英语单词"
+      ],
+      "posted_at": "2026-12-02T03:40:48",
+      "first_seen_at": "2026-12-03T19:43:00.757680",
+      "last_seen_at": "2026-12-17T22:10:21.653424"
+    },
+    {
+      "id": 1188695,
+      "title": "Quality Intern",
+      "company": "Lilly",
+      "brand": "Lilly",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KcehqEYvnunRft33rVDas.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.lilly.com/global/en/job/LILLUSR116414EXTERNALENUS/Quality-Intern",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "GMP",
+        "GLP",
+        "5S管理"
+      ],
+      "posted_at": "2026-12-01T16:00:00",
+      "first_seen_at": "2026-12-03T17:58:28.952370",
+      "last_seen_at": "2026-12-09T04:16:11.198018"
+    },
+    {
+      "id": 1185765,
+      "title": "相机图像测试实习生",
+      "company": "Momenta",
+      "brand": "Momenta",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4AUmO44DI9Eo1PVL4T2sRNL1.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://momenta.jobs.feishu.cn/intern/position/7714252198901795099/detail",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "光学专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "相机工作原理"
+      ],
+      "posted_at": "2026-12-01T00:43:00.223000",
+      "first_seen_at": "2026-12-03T16:30:02.339887",
+      "last_seen_at": "2026-12-17T19:19:15.391385"
+    },
+    {
+      "id": 1188565,
+      "title": "品控 / 质检员（食品方向）",
+      "company": "成都百兴世纪人力资源管理有限公司",
+      "brand": "成都百兴世纪人力资源管理",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229517906994528271",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 7000,
+      "skills": [],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1182562,
+      "title": "热管理系统测试工程师-实习",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7713803140932684051/detail",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "车辆工程",
+        "电气工程及其自动化",
+        "电机电器智能化",
+        "自动化"
+      ],
+      "graduation_requirement": "本科及以上学历，当前处于在读状态，车辆/电机/电气工程/控制工程/自动化等相关专业；",
+      "major_requirement": "车辆/电机/电气工程/控制工程/自动化等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电驱系统/电池系统/充电系统/热管理系统等原理和关键特性",
+        "动力系统测试及相关设备",
+        "编程语言（如Python，C/C++等）"
+      ],
+      "posted_at": "2026-11-30T03:39:15.677000",
+      "first_seen_at": "2026-11-30T21:00:02.067114",
+      "last_seen_at": "2026-12-17T19:18:58.724229"
+    },
+    {
+      "id": 1178384,
+      "title": "项目技术支持实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/9365f75c-cf0b-4740-817a-b9ae8723b856",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "化学",
+        "材料科学与工程",
+        "环境科学与工程类"
+      ],
+      "graduation_requirement": "27届本科或以上在校学生，CET-6。",
+      "major_requirement": "材料科学、化学、水处理、环境、食品接触材料等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET-6",
+        "食品接触、水接触材料、水处理行业相关基础知识"
+      ],
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-17T20:26:47.588434"
+    },
+    {
+      "id": 1178377,
+      "title": "生命科学服务部质量助理实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/3085889b-b8aa-4612-9015-38e80906c9ae",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-17T20:26:47.588434"
+    },
+    {
+      "id": 1178367,
+      "title": "纺织品测试实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/e66429eb-31d1-46f7-a03c-b62c6ea23405",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "化学",
+        "材料类",
+        "纺织类",
+        "轻化工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专学历以上，专业不限，纺织、化学、轻化、材料专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "无经验要求，有纺织、服装工厂或第三方检测实验室工作经验者优先考虑",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-17T20:26:47.588434"
+    },
+    {
+      "id": 1178352,
+      "title": "鞋类测试实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/dae0165f-8097-4c9e-a1c9-40545f94ac8e",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "材料类",
+        "纺织类",
+        "纺织工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专或以上学历，纺织、材料专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "简单的英文单词",
+        "办公室操作软件"
+      ],
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-17T20:26:47.588434"
+    },
+    {
+      "id": 1178307,
+      "title": "电子电气部测试助理实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/3971f7c7-6466-4ade-95a1-e8d272b6cbfa",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，理工科相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-17T20:26:47.588434"
+    },
+    {
+      "id": 1175795,
+      "title": "机械测试工程师实习生-PT",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/168626#/job/c1b89bcd-d81d-4beb-bc90-4d1fddf05927",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "初步统计分析",
+        "中英文测试报告（Test Report）",
+        "拍照与视频记录",
+        "主流 AI 工具",
+        "5Why 等问题分析方法论"
+      ],
+      "posted_at": "2026-11-26T16:30:37",
+      "first_seen_at": "2026-11-26T21:32:47.100377",
+      "last_seen_at": "2026-12-17T19:03:28.466737"
+    },
+    {
+      "id": 1175369,
+      "title": "生产品保实习生",
+      "company": "农夫山泉",
+      "brand": "农夫山泉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9taDizcg2M1qHWmoVS5ON.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/yst/76338#/job/d0c387f0-36fd-4a78-88c4-121cf5434506",
+      "status": "open",
+      "cities": [
+        "张家界"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "张家界"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "化学",
+        "机电技术教育",
+        "食品科学与工程类",
+        "食品质量与安全"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，食品、微生物、生化化工、化学、机电等相关专业，适应倒班。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-26T09:39:18",
+      "first_seen_at": "2026-11-26T20:39:52.771261",
+      "last_seen_at": "2026-12-17T20:08:51.709336"
+    },
+    {
+      "id": 1173205,
+      "title": "Test engineer",
+      "company": "重庆日立能源变压器有限公司",
+      "brand": "重庆日立能源变压器",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Ey5693doEzE2mUxQY3HB3WS.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hitachienergy.zhiye.com/intern/detail?jobAdId=7a2df9fc-8e87-412a-84a4-a1dc827f2bcb",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "solid electrical background",
+        "English speaking skills"
+      ],
+      "posted_at": "2026-11-26T01:07:36.783575",
+      "first_seen_at": "2026-11-25T22:18:35.749819",
+      "last_seen_at": "2026-12-17T21:16:22.335610"
+    },
+    {
+      "id": 1174324,
+      "title": "良率技术员（润鹏实习岗）",
+      "company": "华润微",
+      "brand": "华润微",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://runjob.crc.com.cn#/RecruitDetail?id=2125885205232975874&websiteId=1696784217470013441&typeId=A02",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "微电子科学与工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，电子、微电子等理工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据收集与分析能力",
+        "图像/数据敏锐观察力"
+      ],
+      "posted_at": "2026-11-26T00:00:00",
+      "first_seen_at": "2026-11-26T19:15:41.801994",
+      "last_seen_at": "2026-12-17T19:06:48.280549"
+    },
+    {
+      "id": 1174320,
+      "title": "质量技术员（润鹏实习岗）",
+      "company": "华润微",
+      "brand": "华润微",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://runjob.crc.com.cn#/RecruitDetail?id=2125890395271946243&websiteId=1696784217470013441&typeId=A02",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "材料科学与工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，材料分析、材料科学、电子等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "数据整理能力"
+      ],
+      "posted_at": "2026-11-26T00:00:00",
+      "first_seen_at": "2026-11-26T19:15:41.801994",
+      "last_seen_at": "2026-12-17T19:06:48.280549"
+    },
+    {
+      "id": 1174282,
+      "title": "萤石网络-射频实习生-杭州",
+      "company": "海康威视",
+      "brand": "海康威视",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://talent.hikvision.com/society/position?postId=D9A1A2863618F451458EE81154C7A723",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程"
+      ],
+      "graduation_requirement": "本科及以上在读，通信、电子、微波等相关专业；",
+      "major_requirement": "本科及以上在读，通信、电子、微波等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "设备拆装和线缆连接"
+      ],
+      "posted_at": "2026-11-26T00:00:00",
+      "first_seen_at": "2026-11-26T19:05:40.856801",
+      "last_seen_at": "2026-12-17T19:07:19.775072"
+    },
+    {
+      "id": 1172592,
+      "title": "（实习）2027-QC专员-北京",
+      "company": "康龙化成（北京）新药技术股份有限公司",
+      "brand": "康龙化成新药技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Il6WO2zTKaf4lkRda1VxNLe.webp",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/pharmaron/44352#/job/23b38210-79e2-4e5a-8b61-6878d82454e9",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学"
+      ],
+      "graduation_requirement": "（实习）2027-QC专员-北京",
+      "major_requirement": "专科学历，化学相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语良好",
+        "良好的沟通能力"
+      ],
+      "posted_at": "2026-11-25T17:22:41",
+      "first_seen_at": "2026-11-25T21:05:38.802089",
+      "last_seen_at": "2026-12-17T20:13:38.223912"
+    },
+    {
+      "id": 1172631,
+      "title": "电磁兼容实习生 EMC Intern",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/da3ce1aa-3182-4233-8e25-a3a6eb9b4395",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Currently pursuing a Bachelor’s degree or above in Electrical Engineering, Electronics, Microwave Engineering, Electromagnetics, or a related field.",
+      "major_requirement": "Currently pursuing a Bachelor’s degree or above in Electrical Engineering, Electronics, Microwave Engineering, Electromagnetics, or a related field.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "electromagnetics and EMC fundamentals (coupling paths, common-mode vs. differential-mode, shielding, grounding, filtering)",
+        "experimental thinking",
+        "data-analysis skills (Excel, MATLAB, or Python)",
+        "reading basic circuit schematics",
+        "RF / power-electronics circuit theory",
+        "basic RF test equipment (spectrum analyzer, VNA, oscilloscope) and lab measurement techniques",
+        "English (written and spoken)"
+      ],
+      "posted_at": "2026-11-25T14:41:59",
+      "first_seen_at": "2026-11-25T21:09:38.565800",
+      "last_seen_at": "2026-12-17T20:32:50.692209"
+    },
+    {
+      "id": 1167711,
+      "title": "27届-质量实习生",
+      "company": "法雷奥汽车内部控制（上海）有限公司",
+      "brand": "法雷奥汽车内部控制",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=7204",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "汽车质量工程师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程"
+      ],
+      "graduation_requirement": "27届-质量实习生\n2027届研究生学历，机械制造、车辆工程等理工科专业；",
+      "major_requirement": "2027届研究生学历，机械制造、车辆工程等理工科专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "AI工具",
+        "问题解决能力",
+        "CET-4",
+        "英语可交流"
+      ],
+      "posted_at": "2026-11-24T16:30:00",
+      "first_seen_at": "2026-11-24T19:25:59.387520",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1166416,
+      "title": "质量检验实习生(J10629)",
+      "company": "中元汇吉",
+      "brand": "中元汇吉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jC2ZxGGqDa3jTBHEuRRQ3.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://zybio.zhiye.com/intern/detail?jobAdId=62e68314-5454-4977-9bf2-da6b8fa560f7",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "化学",
+        "机械类",
+        "自动化",
+        "生物制药"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业：专科及以上学历，生物制药、化学、机械、自动化等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T21:38:15",
+      "first_seen_at": "2026-11-23T23:15:13.426867",
+      "last_seen_at": "2026-12-17T19:14:57.226604"
+    },
+    {
+      "id": 1164321,
+      "title": "27届-质量实习生",
+      "company": "法雷奥汽车内部控制（上海）有限公司",
+      "brand": "法雷奥汽车内部控制",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xiQpI2FgbJM18l2ceG0S8t.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=7199",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "汽车质量工程师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程"
+      ],
+      "graduation_requirement": "27届-质量实习生\n2027届研究生学历，机械制造、车辆工程等理工科专业；",
+      "major_requirement": "2027届研究生学历，机械制造、车辆工程等理工科专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "AI工具",
+        "CET-4",
+        "英语可交流",
+        "问题解决能力"
+      ],
+      "posted_at": "2026-11-23T11:49:00",
+      "first_seen_at": "2026-11-23T19:26:47.179291",
+      "last_seen_at": "2026-12-17T21:04:23.916964"
+    },
+    {
+      "id": 1164938,
+      "title": "Product Regulatory Service Intern, Asia Pacific",
+      "company": "Lubrizol Corporation",
+      "brand": "Lubrizol Corporation",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GWdW13FpgM12mgI6rbcGpz.ico",
+      "company_tags": [],
+      "url": "https://jobs.lubrizol.com/job/Pudong-New-District-Product-Regulatory-Service-Intern%2C-Asia-Pacific-SH-201204/1452889400",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "理学"
+      ],
+      "graduation_requirement": "University students with a Master degree in chemical related major",
+      "major_requirement": "University students with a Master degree in chemical related major",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T20:05:45.797568",
+      "last_seen_at": "2026-12-17T20:10:41.938443"
+    },
+    {
+      "id": 1161037,
+      "title": "迪卡侬-产品合规实习生",
+      "company": "迪卡侬",
+      "brand": "迪卡侬",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e22b1ba17d161db1d73e66d6195553d90c265b349dd286c8bb081ab1b3276898.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU646c60942f9d2433ba709262/mc/position/detail?postId=6affab8d80d178ea73b0e86f&recruitType=12",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "标准化工作的基础概念",
+        "项目管理",
+        "沟通协作能力"
+      ],
+      "posted_at": "2026-11-20T10:08:07",
+      "first_seen_at": "2026-11-20T20:52:53.647057",
+      "last_seen_at": "2026-12-12T01:02:19.623535"
+    },
+    {
+      "id": 1160835,
+      "title": "迪卡侬-产品合规实习生",
+      "company": "迪卡侬",
+      "brand": "迪卡侬",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e22b1ba17d161db1d73e66d6195553d90c265b349dd286c8bb081ab1b3276898.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU64631fe6bef57c0907f133c4/pb/posDetail.html?postId=6affab8d80d178ea73b0e86c&postType=society",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "标准化工作的基础概念",
+        "项目管理和沟通协作能力"
+      ],
+      "posted_at": "2026-11-20T10:08:07",
+      "first_seen_at": "2026-11-20T21:35:14.195543",
+      "last_seen_at": "2026-12-12T01:17:15.183444"
+    },
+    {
+      "id": 1160468,
+      "title": "迪卡侬-产品合规实习生",
+      "company": "迪卡侬",
+      "brand": "迪卡侬",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e22b1ba17d161db1d73e66d6195553d90c265b349dd286c8bb081ab1b3276898.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://wecruit.hotjob.cn/SU646c60942f9d2433ba709262/mc/position/detail?postId=6affab8d80d178ea73b0e86c&recruitType=2",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": null,
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "标准化工作的基础概念",
+        "项目管理"
+      ],
+      "posted_at": "2026-11-20T10:08:07",
+      "first_seen_at": "2026-11-20T20:52:53.647057",
+      "last_seen_at": "2026-12-12T01:49:09.544352"
+    },
+    {
+      "id": 1158165,
+      "title": "体系审核专员（实习）(J10657)",
+      "company": "江苏雷利",
+      "brand": "江苏雷利",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2F6DhP3dLCjp1lpVLB1H8yfF.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://leiligroup.zhiye.com/intern/detail?jobAdId=14badeb8-c59a-4ce5-a72a-4d39dfecb8e1",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "体系工程师",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "环境工程",
+        "工业工程",
+        "质量管理工程"
+      ],
+      "graduation_requirement": "在校生，大专及以上学历，每周可稳定到岗5天，早八晚五、能连续实习 3 个月以上；",
+      "major_requirement": "专业不限；质量管理、工业工程、企业管理、环境工程、机械电气、档案管理等相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Word",
+        "Excel",
+        "VLOOKUP",
+        "数据透视表",
+        "条件格式"
+      ],
+      "posted_at": "2026-11-19T15:08:03",
+      "first_seen_at": "2026-11-19T23:03:45.015310",
+      "last_seen_at": "2026-12-17T21:36:34.093590"
+    },
+    {
+      "id": 1157620,
+      "title": "【Intern】传感器实习生",
+      "company": "安徽均胜汽车",
+      "brand": "安徽均胜汽车",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/joyson/94311#/job/b775c34b-5377-42b6-aa11-486fcb1d5438",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械电子工程",
+        "车辆工程",
+        "测控技术与仪器",
+        "电子信息工程",
+        "自动化",
+        "机器人工程"
+      ],
+      "graduation_requirement": "本科及以上学历在读；",
+      "major_requirement": "电子信息工程、自动化、测控技术与仪器、电气工程、机械电子工程、车辆工程、机器人等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电子、电路、传感器或测试相关基础知识",
+        "基础技术文档阅读",
+        "Office办公软件（Excel、Word、PowerPoint）",
+        "数据整理能力",
+        "文档编写能力"
+      ],
+      "posted_at": "2026-11-19T11:32:38",
+      "first_seen_at": "2026-11-19T22:04:28.884461",
+      "last_seen_at": "2026-12-17T19:43:23.189964"
+    }
+  ]
+}
