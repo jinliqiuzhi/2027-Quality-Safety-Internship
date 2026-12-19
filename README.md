@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的质量安全方向的实习岗位，共 75 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_quality-safety_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,8 +50,8 @@
 
 ## 目录
 
-- [质量管理/测试工程师](#质量管理测试工程师)（33）
-- [质检员](#质检员)（16）
+- [质量管理/测试工程师](#质量管理测试工程师)（32）
+- [质检员](#质检员)（17）
 - [体系工程师](#体系工程师)（6）
 - [产品认证工程师](#产品认证工程师)（6）
 - [可靠度工程师](#可靠度工程师)（3）
@@ -96,12 +96,12 @@
 | SGS中国 | 电子电气部测试助理实习生 | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178307.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 博世 | 机械测试工程师实习生-PT | 杭州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1175795.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 特斯拉 | 电磁兼容实习生 EMC Intern | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172631.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 安徽均胜汽车 | 【Intern】传感器实习生 | — | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157620.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 质检员
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 礼来 | Quality Intern | 苏州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1215028.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98) |
 | 河南统一企业 | 取样员（中原区品保部河南品保课）(J36594) | — | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210866.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98) |
 | 健合集团 | 质量检测实习生9327 | — | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98) |
 | 法雷奥新能源汽车 | 质量技术员实习生 | 深圳 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98) |
@@ -123,12 +123,12 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 大众酷翼科技 | Beijing_CARIAD Intern of Quality Management Department _43004025 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216392.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 深圳市章阁仪器 | 质量体系助理工程师实习生（2027届）(J10542) | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214940.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | BioNTech | QA文件管理实习生 | 南通 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214204.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | Roche | QA intern 质量实习生 | — | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211827.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 蔚来 | 冬季实习-试验室认证支持（NLA）-实习生 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209346.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 蔚来 | 冬季实习-试验室认证支持（NLA）-实习生 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209118.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 江苏雷利 | 体系审核专员（实习）(J10657) | 常州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 产品认证工程师
 
