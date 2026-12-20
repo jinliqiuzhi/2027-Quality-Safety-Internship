@@ -1,8 +1,8 @@
 # 2027 质量安全实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的质量安全方向的实习岗位，共 75 个，每天自动更新。
+最近 30 天企业官网新发布的质量安全方向的实习岗位，共 72 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_quality-safety_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -53,9 +53,9 @@
 - [质量管理/测试工程师](#质量管理测试工程师)（32）
 - [质检员](#质检员)（17）
 - [体系工程师](#体系工程师)（6）
-- [产品认证工程师](#产品认证工程师)（6）
 - [可靠度工程师](#可靠度工程师)（3）
 - [汽车质量工程师](#汽车质量工程师)（3）
+- [产品认证工程师](#产品认证工程师)（3）
 - [生产安全员](#生产安全员)（2）
 - [失效分析工程师](#失效分析工程师)（2）
 - [其他](#其他)（4）
@@ -130,17 +130,6 @@
 | 蔚来 | 冬季实习-试验室认证支持（NLA）-实习生 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209346.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 蔚来 | 冬季实习-试验室认证支持（NLA）-实习生 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209118.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BD%93%E7%B3%BB%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
-## 产品认证工程师
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 东风汽车 | 商企-法规认证实习生 | — | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199231.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 海康威视 | 萤石网络-射频实习生-杭州 | 杭州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174282.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| Lubrizol Corporation | Product Regulatory Service Intern, Asia Pacific | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1164938.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 迪卡侬 | 迪卡侬-产品合规实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161037.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 迪卡侬 | 迪卡侬-产品合规实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160835.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 迪卡侬 | 迪卡侬-产品合规实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160468.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-
 ## 可靠度工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
@@ -156,6 +145,14 @@
 | 法雷奥新能源汽车 | 项目质量实习生 | 深圳 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208087.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 法雷奥汽车内部控制 | 27届-质量实习生 | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1167711.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 法雷奥汽车内部控制 | 27届-质量实习生 | 上海 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1164321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+
+## 产品认证工程师
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 东风汽车 | 商企-法规认证实习生 | — | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199231.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 海康威视 | 萤石网络-射频实习生-杭州 | 杭州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174282.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| Lubrizol Corporation | Product Regulatory Service Intern, Asia Pacific | — | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1164938.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 生产安全员
 
