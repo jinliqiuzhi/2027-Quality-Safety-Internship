@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218090,
+      "title": "【Intern】供应商质量管理实习生",
+      "company": "安徽均胜汽车",
+      "brand": "安徽均胜汽车",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/joyson/94311#/job/6443154c-b9bc-400d-8073-dbd21fe569f0",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "汽车质量工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "质量管理工程"
+      ],
+      "graduation_requirement": "本科在读",
+      "major_requirement": "本科在读，中国计量大学质量管理专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "工作经验不限。",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "压铸、金属件、模内注塑或电子电器等产品相关知识和设计要点",
+        "Excel",
+        "PPT",
+        "常用办公软件"
+      ],
+      "posted_at": "2026-12-21T02:32:08",
+      "first_seen_at": "2026-12-21T19:53:02.612564",
+      "last_seen_at": "2026-12-21T19:54:30.525318"
+    },
     {
       "id": 1216392,
       "title": "Beijing_CARIAD Intern of Quality Management Department _43004025",
@@ -55,7 +103,63 @@
       ],
       "posted_at": "2026-12-18T05:09:13",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-20T23:44:21.863793"
+      "last_seen_at": "2026-12-21T21:05:13.376455"
+    },
+    {
+      "id": 1218855,
+      "title": "软件测试实习生",
+      "company": "经纬恒润（天津）研究开发有限公司",
+      "brand": "经纬恒润研究开发",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231977812821547016",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车",
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "车辆工程",
+        "电子信息类",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "在校生",
+      "major_requirement": "本科及以上学历，电子、控制、车辆工程、电子信息、自动化、计算机等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 130,
+      "salary_max": 150,
+      "skills": [],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T21:20:25.513232"
     },
     {
       "id": 1214940,
@@ -112,7 +216,7 @@
       ],
       "posted_at": "2026-12-17T05:17:21",
       "first_seen_at": "2026-12-17T22:10:21.653424",
-      "last_seen_at": "2026-12-20T22:18:28.913702"
+      "last_seen_at": "2026-12-21T22:19:14.880344"
     },
     {
       "id": 1213296,
@@ -167,14 +271,14 @@
       ],
       "posted_at": "2026-12-16T23:42:10",
       "first_seen_at": "2026-12-17T19:10:40.059526",
-      "last_seen_at": "2026-12-20T19:11:13.072221"
+      "last_seen_at": "2026-12-21T19:11:24.257067"
     },
     {
       "id": 1213589,
       "title": "硅后验证实习生",
       "company": "Momenta",
       "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4AUmO44DI9Eo1PVL4T2sRNL1.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -230,7 +334,7 @@
       ],
       "posted_at": "2026-12-16T18:38:47.759000",
       "first_seen_at": "2026-12-17T19:19:39.756672",
-      "last_seen_at": "2026-12-20T19:19:54.316924"
+      "last_seen_at": "2026-12-21T19:22:08.981968"
     },
     {
       "id": 1213888,
@@ -278,7 +382,7 @@
       ],
       "posted_at": "2026-12-16T17:10:27.930000",
       "first_seen_at": "2026-12-17T19:28:20.613668",
-      "last_seen_at": "2026-12-20T19:30:53.709353"
+      "last_seen_at": "2026-12-21T20:01:02.210508"
     },
     {
       "id": 1215028,
@@ -388,7 +492,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:51:31.746396",
-      "last_seen_at": "2026-12-20T19:45:15.975870"
+      "last_seen_at": "2026-12-21T19:20:19.771457"
     },
     {
       "id": 1211272,
@@ -448,7 +552,7 @@
       ],
       "posted_at": "2026-12-15T23:41:10.215000",
       "first_seen_at": "2026-12-16T19:15:45.315966",
-      "last_seen_at": "2026-12-20T19:16:02.158411"
+      "last_seen_at": "2026-12-21T19:18:14.746054"
     },
     {
       "id": 1211827,
@@ -500,7 +604,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:52:58.716317",
-      "last_seen_at": "2026-12-20T20:28:49.887310"
+      "last_seen_at": "2026-12-21T19:53:00.041103"
     },
     {
       "id": 1210215,
@@ -566,7 +670,7 @@
       ],
       "posted_at": "2026-12-15T09:49:44",
       "first_seen_at": "2026-12-15T20:50:21.504749",
-      "last_seen_at": "2026-12-20T20:36:49.010439"
+      "last_seen_at": "2026-12-21T20:40:23.235877"
     },
     {
       "id": 1210866,
@@ -631,7 +735,7 @@
       ],
       "posted_at": "2026-12-15T05:03:39",
       "first_seen_at": "2026-12-15T22:14:19.487604",
-      "last_seen_at": "2026-12-20T22:12:20.386429"
+      "last_seen_at": "2026-12-21T22:12:31.918789"
     },
     {
       "id": 1208246,
@@ -677,7 +781,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:44:30",
       "first_seen_at": "2026-12-14T21:38:43.256026",
-      "last_seen_at": "2026-12-20T21:44:34.929098"
+      "last_seen_at": "2026-12-21T21:50:00.248113"
     },
     {
       "id": 1207015,
@@ -727,7 +831,7 @@
       ],
       "posted_at": "2026-12-14T05:59:30",
       "first_seen_at": "2026-12-14T19:41:41.093924",
-      "last_seen_at": "2026-12-20T20:36:47.651561"
+      "last_seen_at": "2026-12-21T19:45:54.071930"
     },
     {
       "id": 1208090,
@@ -783,7 +887,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1208087,
@@ -845,7 +949,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1208085,
@@ -904,7 +1008,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1208083,
@@ -961,14 +1065,14 @@
       ],
       "posted_at": "2026-12-14T03:05:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1206543,
       "title": "工程测试实习生（存算与AI） - 芯片研发",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1033,7 +1137,7 @@
       ],
       "posted_at": "2026-12-13T22:43:42.562000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1206629,
@@ -1093,7 +1197,7 @@
       ],
       "posted_at": "2026-12-13T19:20:06.001000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1206627,
@@ -1153,7 +1257,7 @@
       ],
       "posted_at": "2026-12-13T19:19:58.284000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1208235,
@@ -1208,7 +1312,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:36:20.082887",
-      "last_seen_at": "2026-12-20T20:48:41.398744"
+      "last_seen_at": "2026-12-21T20:26:54.171322"
     },
     {
       "id": 1208062,
@@ -1263,7 +1367,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1207301,
@@ -1314,7 +1418,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:07:36.680165",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:51:24.611171"
     },
     {
       "id": 1206463,
@@ -1371,7 +1475,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:08:54.305449",
-      "last_seen_at": "2026-12-20T19:36:31.776388"
+      "last_seen_at": "2026-12-21T19:10:49.434460"
     },
     {
       "id": 1203790,
@@ -1430,7 +1534,7 @@
       ],
       "posted_at": "2026-12-11T03:35:56",
       "first_seen_at": "2026-12-11T17:42:57.948189",
-      "last_seen_at": "2026-12-20T20:52:21.417771"
+      "last_seen_at": "2026-12-21T20:54:23.863763"
     },
     {
       "id": 1205082,
@@ -1474,7 +1578,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-20T21:26:24.260536"
+      "last_seen_at": "2026-12-21T19:50:57.854493"
     },
     {
       "id": 1203988,
@@ -1525,7 +1629,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-20T19:36:31.776388"
+      "last_seen_at": "2026-12-21T19:10:49.434460"
     },
     {
       "id": 1205734,
@@ -1592,7 +1696,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-20T21:48:28.341395"
+      "last_seen_at": "2026-12-21T21:53:32.807666"
     },
     {
       "id": 1205731,
@@ -1657,7 +1761,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-20T21:48:28.341395"
+      "last_seen_at": "2026-12-21T21:53:32.807666"
     },
     {
       "id": 1205736,
@@ -1723,7 +1827,7 @@
       ],
       "posted_at": "2026-12-10T08:46:14",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-20T21:48:28.341395"
+      "last_seen_at": "2026-12-21T21:53:32.807666"
     },
     {
       "id": 1209346,
@@ -1784,7 +1888,7 @@
       ],
       "posted_at": "2026-12-09T18:10:48.474000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-20T19:23:28.822119"
+      "last_seen_at": "2026-12-21T19:25:53.788759"
     },
     {
       "id": 1209118,
@@ -1842,7 +1946,7 @@
       ],
       "posted_at": "2026-12-09T18:10:48.474000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-20T19:22:19.755437"
+      "last_seen_at": "2026-12-21T19:25:02.393385"
     },
     {
       "id": 1201766,
@@ -1894,7 +1998,7 @@
       ],
       "posted_at": "2026-12-09T17:31:05.770000",
       "first_seen_at": "2026-12-10T19:13:57.496489",
-      "last_seen_at": "2026-12-20T19:20:28.389787"
+      "last_seen_at": "2026-12-21T19:21:10.067160"
     },
     {
       "id": 1200228,
@@ -1947,7 +2051,7 @@
       ],
       "posted_at": "2026-12-09T08:59:57",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-20T19:25:25.287066"
+      "last_seen_at": "2026-12-21T19:25:34.500082"
     },
     {
       "id": 1200230,
@@ -2005,7 +2109,7 @@
       ],
       "posted_at": "2026-12-09T08:56:27",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-20T19:25:25.287066"
+      "last_seen_at": "2026-12-21T19:25:34.500082"
     },
     {
       "id": 1200231,
@@ -2059,7 +2163,7 @@
       ],
       "posted_at": "2026-12-09T08:53:23",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-20T19:25:25.287066"
+      "last_seen_at": "2026-12-21T19:25:34.500082"
     },
     {
       "id": 1200232,
@@ -2111,14 +2215,14 @@
       ],
       "posted_at": "2026-12-09T08:31:33",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-20T19:25:25.287066"
+      "last_seen_at": "2026-12-21T19:25:34.500082"
     },
     {
       "id": 1199231,
       "title": "商企-法规认证实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -2157,7 +2261,7 @@
       "skills": [],
       "posted_at": "2026-12-09T08:01:13",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1201284,
@@ -2215,7 +2319,7 @@
       ],
       "posted_at": "2026-12-09T02:47:56",
       "first_seen_at": "2026-12-09T21:50:06.812354",
-      "last_seen_at": "2026-12-20T22:57:13.853323"
+      "last_seen_at": "2026-12-21T20:48:39.765595"
     },
     {
       "id": 1197551,
@@ -2269,7 +2373,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-20T22:32:52.931092"
+      "last_seen_at": "2026-12-21T20:41:02.298518"
     },
     {
       "id": 1194257,
@@ -2322,7 +2426,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-20T19:08:13.080385"
+      "last_seen_at": "2026-12-21T19:05:35.833962"
     },
     {
       "id": 1197553,
@@ -2374,7 +2478,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-20T22:32:52.931092"
+      "last_seen_at": "2026-12-21T20:41:02.298518"
     },
     {
       "id": 1194259,
@@ -2426,7 +2530,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-20T19:08:13.080385"
+      "last_seen_at": "2026-12-21T19:05:35.833962"
     },
     {
       "id": 1197554,
@@ -2482,7 +2586,7 @@
       ],
       "posted_at": "2026-12-07T08:50:11",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-20T22:32:52.931092"
+      "last_seen_at": "2026-12-21T20:41:02.298518"
     },
     {
       "id": 1197736,
@@ -2532,14 +2636,14 @@
       "skills": [],
       "posted_at": "2026-12-07T02:18:43",
       "first_seen_at": "2026-12-08T20:16:08.099916",
-      "last_seen_at": "2026-12-21T00:17:23.976191"
+      "last_seen_at": "2026-12-21T21:27:11.783086"
     },
     {
       "id": 1191832,
       "title": "可靠性实习生（存算与AI） - 芯片研发",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -2597,7 +2701,7 @@
       ],
       "posted_at": "2026-12-03T22:31:18.902000",
       "first_seen_at": "2026-12-04T19:07:13.533825",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1191405,
@@ -2655,58 +2759,11 @@
       "last_seen_at": "2026-12-13T22:26:28.148155"
     },
     {
-      "id": 1187030,
-      "title": "BNC供应商质量管理实习生",
-      "company": "健合",
-      "brand": "健合",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hhgroup/164490#/job/a6568934-196f-409b-a6c6-b66b7af8e413",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质量管理/测试工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "食品科学与工程类",
-        "食品质量与安全"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "食品相关专业优先，实习期间不需要进入生产车间",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel或其他数据分析软件",
-        "函数公式进行快速的数据处理"
-      ],
-      "posted_at": "2026-12-03T03:22:50",
-      "first_seen_at": "2026-12-03T17:16:42.041014",
-      "last_seen_at": "2026-12-20T20:36:47.651561"
-    },
-    {
       "id": 1185061,
       "title": "Intern",
       "company": "UL Solutions",
       "brand": "UL Solutions",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4cCZefTWDmo2ePtx34wR8Jc.png",
       "company_tags": [
         "foreign"
       ],
@@ -2750,7 +2807,7 @@
       ],
       "posted_at": "2026-12-02T18:38:40",
       "first_seen_at": "2026-12-03T16:16:54.719790",
-      "last_seen_at": "2026-12-20T19:15:38.571208"
+      "last_seen_at": "2026-12-21T19:15:56.369828"
     },
     {
       "id": 1191386,
@@ -2810,7 +2867,7 @@
       ],
       "posted_at": "2026-12-02T03:40:48",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-20T22:18:28.913702"
+      "last_seen_at": "2026-12-21T22:19:14.880344"
     },
     {
       "id": 1191382,
@@ -2866,7 +2923,7 @@
       ],
       "posted_at": "2026-12-02T03:40:48",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-20T22:18:28.913702"
+      "last_seen_at": "2026-12-21T22:19:14.880344"
     },
     {
       "id": 1188695,
@@ -2926,7 +2983,7 @@
       "title": "相机图像测试实习生",
       "company": "Momenta",
       "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4AUmO44DI9Eo1PVL4T2sRNL1.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -2974,7 +3031,7 @@
       ],
       "posted_at": "2026-12-01T00:43:00.223000",
       "first_seen_at": "2026-12-03T16:30:02.339887",
-      "last_seen_at": "2026-12-20T19:19:23.329326"
+      "last_seen_at": "2026-12-21T19:21:35.789729"
     },
     {
       "id": 1188565,
@@ -3021,7 +3078,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1182562,
@@ -3080,14 +3137,14 @@
       ],
       "posted_at": "2026-11-30T03:39:15.677000",
       "first_seen_at": "2026-11-30T21:00:02.067114",
-      "last_seen_at": "2026-12-20T19:19:01.630683"
+      "last_seen_at": "2026-12-21T19:21:31.653742"
     },
     {
       "id": 1178384,
       "title": "项目技术支持实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/9365f75c-cf0b-4740-817a-b9ae8723b856",
       "status": "open",
@@ -3136,14 +3193,14 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1178377,
       "title": "生命科学服务部质量助理实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/3085889b-b8aa-4612-9015-38e80906c9ae",
       "status": "open",
@@ -3183,66 +3240,14 @@
       "skills": [],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
-    },
-    {
-      "id": 1178367,
-      "title": "纺织品测试实习生",
-      "company": "SGS中国",
-      "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
-      "company_tags": [],
-      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/e66429eb-31d1-46f7-a03c-b62c6ea23405",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质检员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "化学",
-        "材料类",
-        "纺织类",
-        "轻化工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "大专学历以上，专业不限，纺织、化学、轻化、材料专业优先；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无经验要求，有纺织、服装工厂或第三方检测实验室工作经验者优先考虑",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-27T11:03:15",
-      "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1178352,
       "title": "鞋类测试实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/dae0165f-8097-4c9e-a1c9-40545f94ac8e",
       "status": "open",
@@ -3289,14 +3294,14 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1178307,
       "title": "电子电气部测试助理实习生",
       "company": "SGS中国",
       "brand": "SGS中国",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MiDMI2CE9Po3D1gjz1FWbKC.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/3971f7c7-6466-4ade-95a1-e8d272b6cbfa",
       "status": "open",
@@ -3336,42 +3341,44 @@
       "skills": [],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-20T22:16:43.867815"
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
-      "id": 1175795,
-      "title": "机械测试工程师实习生-PT",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/168626#/job/c1b89bcd-d81d-4beb-bc90-4d1fddf05927",
+      "id": 1178246,
+      "title": "半导体测试助理实习生",
+      "company": "SGS中国",
+      "brand": "SGS中国",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29p4nEDW6sv4bvnLhoJ81N.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/social-recruitment/sgs/74103#/job/3820e0f0-f8e6-4e53-b064-777e5159eec8",
       "status": "open",
       "cities": [
-        "杭州"
+        "苏州"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
+          "province": "江苏",
+          "city": "苏州"
         }
       ],
       "recruit_type": "intern",
       "category": "生产制造",
       "subcategory": "质量安全",
       "category_l3": "质量管理/测试工程师",
-      "education_min": "bachelor",
+      "education_min": "college",
       "years_min": 0,
       "years_max": 0,
       "industries": [
-        "汽车"
+        "专业服务"
       ],
-      "majors": [],
+      "majors": [
+        "材料类",
+        "微电子科学与工程",
+        "化工与制药类"
+      ],
       "graduation_requirement": null,
-      "major_requirement": null,
+      "major_requirement": "大专及以上学历，机电一体化/电子相关/化工/材料相关专业优先；",
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -3383,16 +3390,11 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "Excel",
-        "初步统计分析",
-        "中英文测试报告（Test Report）",
-        "拍照与视频记录",
-        "主流 AI 工具",
-        "5Why 等问题分析方法论"
+        "Office 软件操作"
       ],
-      "posted_at": "2026-11-26T16:30:37",
-      "first_seen_at": "2026-11-26T21:32:47.100377",
-      "last_seen_at": "2026-12-20T19:14:31.051011"
+      "posted_at": "2026-11-27T11:03:15",
+      "first_seen_at": "2026-11-27T20:54:27.450440",
+      "last_seen_at": "2026-12-21T20:35:37.179764"
     },
     {
       "id": 1175369,
@@ -3446,7 +3448,7 @@
       "skills": [],
       "posted_at": "2026-11-26T09:39:18",
       "first_seen_at": "2026-11-26T20:39:52.771261",
-      "last_seen_at": "2026-12-20T21:40:07.271194"
+      "last_seen_at": "2026-12-21T20:18:50.058411"
     },
     {
       "id": 1173205,
@@ -3498,14 +3500,14 @@
       ],
       "posted_at": "2026-11-26T01:07:36.783575",
       "first_seen_at": "2026-11-25T22:18:35.749819",
-      "last_seen_at": "2026-12-20T21:30:31.866247"
+      "last_seen_at": "2026-12-21T21:36:26.320038"
     },
     {
       "id": 1174324,
       "title": "良率技术员（润鹏实习岗）",
       "company": "华润微",
       "brand": "华润微",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
       "company_tags": [
         "listed"
       ],
@@ -3553,14 +3555,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:15:41.801994",
-      "last_seen_at": "2026-12-20T19:11:03.547597"
+      "last_seen_at": "2026-12-21T19:06:47.002800"
     },
     {
       "id": 1174320,
       "title": "质量技术员（润鹏实习岗）",
       "company": "华润微",
       "brand": "华润微",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
       "company_tags": [
         "listed"
       ],
@@ -3608,7 +3610,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:15:41.801994",
-      "last_seen_at": "2026-12-20T19:11:03.547597"
+      "last_seen_at": "2026-12-21T19:06:47.002800"
     },
     {
       "id": 1174282,
@@ -3663,7 +3665,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:05:40.856801",
-      "last_seen_at": "2026-12-20T19:19:06.283931"
+      "last_seen_at": "2026-12-21T19:19:11.586125"
     },
     {
       "id": 1172592,
@@ -3719,7 +3721,7 @@
       ],
       "posted_at": "2026-11-25T17:22:41",
       "first_seen_at": "2026-11-25T21:05:38.802089",
-      "last_seen_at": "2026-12-20T21:58:21.204283"
+      "last_seen_at": "2026-12-21T20:23:16.617683"
     },
     {
       "id": 1172631,
@@ -3778,7 +3780,7 @@
       ],
       "posted_at": "2026-11-25T14:41:59",
       "first_seen_at": "2026-11-25T21:09:38.565800",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1167711,
@@ -3838,14 +3840,14 @@
       ],
       "posted_at": "2026-11-24T16:30:00",
       "first_seen_at": "2026-11-24T19:25:59.387520",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1166416,
       "title": "质量检验实习生(J10629)",
       "company": "中元汇吉",
       "brand": "中元汇吉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jC2ZxGGqDa3jTBHEuRRQ3.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ym74T3I901e4oc2l63TJmia.png",
       "company_tags": [
         "unicorn"
       ],
@@ -3892,7 +3894,7 @@
       "skills": [],
       "posted_at": "2026-11-23T21:38:15",
       "first_seen_at": "2026-11-23T23:15:13.426867",
-      "last_seen_at": "2026-12-20T19:14:59.334525"
+      "last_seen_at": "2026-12-21T19:15:05.954357"
     },
     {
       "id": 1164321,
@@ -3952,7 +3954,7 @@
       ],
       "posted_at": "2026-11-23T11:49:00",
       "first_seen_at": "2026-11-23T19:26:47.179291",
-      "last_seen_at": "2026-12-20T20:49:02.889038"
+      "last_seen_at": "2026-12-21T20:42:44.958005"
     },
     {
       "id": 1164938,
@@ -3994,7 +3996,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T20:05:45.797568",
-      "last_seen_at": "2026-12-20T20:05:10.826873"
+      "last_seen_at": "2026-12-21T19:39:28.758427"
     }
   ]
 }
