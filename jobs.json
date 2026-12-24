@@ -1,7 +1,394 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1223301,
+      "title": "实习-测试工程师",
+      "company": "零跑汽车",
+      "brand": "零跑汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Detq7ryVOL1JPEKa2hW6n3.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://leapmotor.zhiye.com/intern/detail?jobAdId=7bd4c34c-c578-4fd3-b280-78ca59fc0b39",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息工程",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "全日制本科及以上，计算机及电子相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "汽车电子相关控制器功能",
+        "车辆CAN网络知识",
+        "CANoe",
+        "Tsmaster",
+        "基础测试环境搭建",
+        "用例执行",
+        "数据记录",
+        "测试报告编写"
+      ],
+      "posted_at": "2026-12-23T10:13:48",
+      "first_seen_at": "2026-12-23T21:38:23.148005",
+      "last_seen_at": "2026-12-23T21:39:40.901175"
+    },
+    {
+      "id": 1222404,
+      "title": "合规实习生",
+      "company": "SHEIN",
+      "brand": "希音",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/shein/2932#/job/ca17fe67-a395-467b-82dd-9e55e1ccb267",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "产品认证工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "化学",
+        "食品科学与工程类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "化学、生物、食品等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级以上",
+        "基本读写",
+        "沟通交流能力"
+      ],
+      "posted_at": "2026-12-23T03:42:04",
+      "first_seen_at": "2026-12-23T20:01:02.308307",
+      "last_seen_at": "2026-12-23T20:02:50.932900"
+    },
+    {
+      "id": 1222687,
+      "title": "可靠性实习生 -上海",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/5e813de0-584d-434f-ab20-d8a94ce73f40",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "可靠度工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "Candidates from the class of 2027 and later are eligible.",
+      "major_requirement": "Major in reliability engineering or related fields preferred.",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "reliability knowledge",
+        "problem-solving skills",
+        "Basic English proficiency"
+      ],
+      "posted_at": "2026-12-23T01:34:59",
+      "first_seen_at": "2026-12-23T20:36:18.835914",
+      "last_seen_at": "2026-12-23T20:38:32.127751"
+    },
+    {
+      "id": 1223391,
+      "title": "理化助理检验技师（中原区品保部）(J36640)",
+      "company": "济南统一企业有限公司",
+      "brand": "济南统一企业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oeFek2Ff0zJ28uS9x1mvgJm.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://uni-president.zhiye.com/intern/detail?jobAdId=e5125df6-8a23-4956-8f6e-9b7ea0df602f",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": ""
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": 1,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "食品安全与检测"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专及以上学历，食品相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "1年（含）以上检验工作经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "食品微生物基础知识",
+        "食品生产工艺基础",
+        "食品检测知识",
+        "统计学基础知识",
+        "问题解析基础知识",
+        "基础电脑操作技能",
+        "OFFICE办公软件使用技能",
+        "食品相关检验方法",
+        "相关原料异常分析"
+      ],
+      "posted_at": "2026-12-23T00:56:20",
+      "first_seen_at": "2026-12-23T22:10:23.627417",
+      "last_seen_at": "2026-12-23T22:11:44.592660"
+    },
+    {
+      "id": 1222562,
+      "title": "最终检验工程师（实习生）",
+      "company": "ABB",
+      "brand": "ABB",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.abb/china/zh/job/ABB1GLOBALJR00056884EXTERNALZHCHINA/最终检验工程师-实习生",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大学本科学历，自动化或电子工程或相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T20:20:44.541718",
+      "last_seen_at": "2026-12-23T20:24:23.669849"
+    },
+    {
+      "id": 1222556,
+      "title": "Final testing engineer（实习生）",
+      "company": "ABB",
+      "brand": "ABB",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.abb/china/zh/job/ABB1GLOBALJR00056890EXTERNALZHCHINA/Final-testing-engineer-实习生",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大学本科学历，自动化或电子工程或相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T20:20:44.541718",
+      "last_seen_at": "2026-12-23T20:23:21.512632"
+    },
+    {
+      "id": 1221535,
+      "title": "检测员（实习生）(J16670)",
+      "company": "贝因美",
+      "brand": "贝因美",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/13Itj74q01bh1j7U9d20pdjx.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://beingmate.zhiye.com/zpdetail/311211509",
+      "status": "open",
+      "cities": [
+        "宜昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "宜昌"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质检员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "化学",
+        "生物科学类",
+        "食品科学与工程类"
+      ],
+      "graduation_requirement": "大专以上在校学生，食品，化学，生物等相关专业。",
+      "major_requirement": "大专以上在校学生，食品，化学，生物等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T16:00:00",
+      "first_seen_at": "2026-12-23T19:03:22.781304",
+      "last_seen_at": "2026-12-23T19:05:17.675885"
+    },
     {
       "id": 1220649,
       "title": "工艺改善储干/实习生",
@@ -55,7 +442,7 @@
       ],
       "posted_at": "2026-12-22T09:16:07",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:46:21.880757"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1220970,
@@ -107,7 +494,7 @@
       ],
       "posted_at": "2026-12-22T09:00:32",
       "first_seen_at": "2026-12-22T20:48:45.613172",
-      "last_seen_at": "2026-12-22T20:50:23.139197"
+      "last_seen_at": "2026-12-23T20:44:20.169220"
     },
     {
       "id": 1219900,
@@ -161,7 +548,7 @@
       ],
       "posted_at": "2026-12-22T09:00:32",
       "first_seen_at": "2026-12-22T19:17:29.464226",
-      "last_seen_at": "2026-12-22T19:19:11.344213"
+      "last_seen_at": "2026-12-23T19:17:29.764370"
     },
     {
       "id": 1218090,
@@ -209,7 +596,7 @@
       ],
       "posted_at": "2026-12-21T02:32:08",
       "first_seen_at": "2026-12-21T19:53:02.612564",
-      "last_seen_at": "2026-12-22T19:51:06.418509"
+      "last_seen_at": "2026-12-23T19:48:25.801755"
     },
     {
       "id": 1220651,
@@ -261,7 +648,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-22T20:45:18.403137"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1216392,
@@ -316,7 +703,7 @@
       ],
       "posted_at": "2026-12-18T05:09:13",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-22T20:59:04.389007"
+      "last_seen_at": "2026-12-23T20:54:55.520047"
     },
     {
       "id": 1218855,
@@ -372,7 +759,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1214940,
@@ -429,7 +816,7 @@
       ],
       "posted_at": "2026-12-17T05:17:21",
       "first_seen_at": "2026-12-17T22:10:21.653424",
-      "last_seen_at": "2026-12-22T22:18:52.789074"
+      "last_seen_at": "2026-12-23T22:20:35.774064"
     },
     {
       "id": 1213296,
@@ -484,7 +871,7 @@
       ],
       "posted_at": "2026-12-16T23:42:10",
       "first_seen_at": "2026-12-17T19:10:40.059526",
-      "last_seen_at": "2026-12-22T19:11:23.324531"
+      "last_seen_at": "2026-12-23T19:11:25.031450"
     },
     {
       "id": 1213589,
@@ -547,7 +934,7 @@
       ],
       "posted_at": "2026-12-16T18:38:47.759000",
       "first_seen_at": "2026-12-17T19:19:39.756672",
-      "last_seen_at": "2026-12-22T19:20:07.545003"
+      "last_seen_at": "2026-12-23T19:22:09.825442"
     },
     {
       "id": 1213888,
@@ -595,7 +982,7 @@
       ],
       "posted_at": "2026-12-16T17:10:27.930000",
       "first_seen_at": "2026-12-17T19:28:20.613668",
-      "last_seen_at": "2026-12-22T19:57:00.811943"
+      "last_seen_at": "2026-12-23T19:33:09.002363"
     },
     {
       "id": 1215028,
@@ -651,61 +1038,6 @@
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-18T19:01:51.172803",
       "last_seen_at": "2026-12-19T19:01:42.718613"
-    },
-    {
-      "id": 1214204,
-      "title": "QA文件管理实习生",
-      "company": "BioNTech",
-      "brand": "BioNTech",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/AXyW21hGSgczDTpJ21LVrI.png",
-      "company_tags": [],
-      "url": "https://jobs.biontech.com/job/Nantong-QA%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86%E5%AE%9E%E4%B9%A0%E7%94%9F-JS-226000/1467053133",
-      "status": "open",
-      "cities": [
-        "南通"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南通"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "体系工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "化学",
-        "药学",
-        "管理学",
-        "质量管理工程"
-      ],
-      "graduation_requirement": "大专或以上学历在读；",
-      "major_requirement": "药学、生物、化学、质量管理或文档管理等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Microsoft Word、Excel 和 PowerPoint 等办公软件",
-        "清晰、规范地编写和整理文件"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:51:31.746396",
-      "last_seen_at": "2026-12-22T19:19:39.577152"
     },
     {
       "id": 1211272,
@@ -765,7 +1097,7 @@
       ],
       "posted_at": "2026-12-15T23:41:10.215000",
       "first_seen_at": "2026-12-16T19:15:45.315966",
-      "last_seen_at": "2026-12-22T19:16:11.888840"
+      "last_seen_at": "2026-12-23T19:18:09.715856"
     },
     {
       "id": 1211827,
@@ -817,7 +1149,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:52:58.716317",
-      "last_seen_at": "2026-12-22T20:07:02.375905"
+      "last_seen_at": "2026-12-23T20:05:01.169129"
     },
     {
       "id": 1210215,
@@ -883,7 +1215,7 @@
       ],
       "posted_at": "2026-12-15T09:49:44",
       "first_seen_at": "2026-12-15T20:50:21.504749",
-      "last_seen_at": "2026-12-22T20:54:23.558689"
+      "last_seen_at": "2026-12-23T21:08:22.656459"
     },
     {
       "id": 1208246,
@@ -929,7 +1261,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:44:30",
       "first_seen_at": "2026-12-14T21:38:43.256026",
-      "last_seen_at": "2026-12-22T21:44:40.136492"
+      "last_seen_at": "2026-12-23T21:48:39.241516"
     },
     {
       "id": 1207015,
@@ -979,7 +1311,7 @@
       ],
       "posted_at": "2026-12-14T05:59:30",
       "first_seen_at": "2026-12-14T19:41:41.093924",
-      "last_seen_at": "2026-12-22T19:43:08.048398"
+      "last_seen_at": "2026-12-23T19:43:45.483704"
     },
     {
       "id": 1208090,
@@ -1035,7 +1367,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-22T20:57:12.323283"
+      "last_seen_at": "2026-12-23T20:40:41.936256"
     },
     {
       "id": 1208087,
@@ -1097,7 +1429,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-22T20:57:12.323283"
+      "last_seen_at": "2026-12-23T20:40:41.936256"
     },
     {
       "id": 1208085,
@@ -1156,7 +1488,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-22T20:57:12.323283"
+      "last_seen_at": "2026-12-23T20:40:41.936256"
     },
     {
       "id": 1208083,
@@ -1213,7 +1545,7 @@
       ],
       "posted_at": "2026-12-14T03:05:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-22T20:57:12.323283"
+      "last_seen_at": "2026-12-23T20:40:41.936256"
     },
     {
       "id": 1206543,
@@ -1285,7 +1617,7 @@
       ],
       "posted_at": "2026-12-13T22:43:42.562000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1206629,
@@ -1345,7 +1677,7 @@
       ],
       "posted_at": "2026-12-13T19:20:06.001000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1206627,
@@ -1405,7 +1737,7 @@
       ],
       "posted_at": "2026-12-13T19:19:58.284000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1208235,
@@ -1460,7 +1792,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:36:20.082887",
-      "last_seen_at": "2026-12-22T19:35:00.791511"
+      "last_seen_at": "2026-12-23T21:08:24.778874"
     },
     {
       "id": 1208062,
@@ -1515,7 +1847,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1207301,
@@ -1566,7 +1898,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:07:36.680165",
-      "last_seen_at": "2026-12-22T20:03:20.538859"
+      "last_seen_at": "2026-12-23T20:05:23.896722"
     },
     {
       "id": 1206463,
@@ -1623,7 +1955,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:08:54.305449",
-      "last_seen_at": "2026-12-22T19:10:40.145156"
+      "last_seen_at": "2026-12-23T19:10:42.473840"
     },
     {
       "id": 1203790,
@@ -1682,7 +2014,7 @@
       ],
       "posted_at": "2026-12-11T03:35:56",
       "first_seen_at": "2026-12-11T17:42:57.948189",
-      "last_seen_at": "2026-12-22T21:08:23.227921"
+      "last_seen_at": "2026-12-23T21:16:23.923267"
     },
     {
       "id": 1205082,
@@ -1726,7 +2058,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-22T20:34:52.418775"
+      "last_seen_at": "2026-12-23T20:28:53.753179"
     },
     {
       "id": 1203988,
@@ -1777,7 +2109,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-22T19:10:40.145156"
+      "last_seen_at": "2026-12-23T19:10:42.473840"
     },
     {
       "id": 1205734,
@@ -1844,7 +2176,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-22T21:50:30.690612"
+      "last_seen_at": "2026-12-23T21:52:45.994606"
     },
     {
       "id": 1205731,
@@ -1909,7 +2241,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-22T21:50:30.690612"
+      "last_seen_at": "2026-12-23T21:52:45.994606"
     },
     {
       "id": 1205736,
@@ -1975,126 +2307,7 @@
       ],
       "posted_at": "2026-12-10T08:46:14",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-22T21:50:30.690612"
-    },
-    {
-      "id": 1209346,
-      "title": "冬季实习-试验室认证支持（NLA）-实习生",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7717485027701213483/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "体系工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "车辆工程",
-        "工程管理",
-        "工业工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上，工业工程、车辆工程、项目管理/工程管理等相关理工科专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "甘特图",
-        "WBS",
-        "时间线",
-        "状态表",
-        "HOQ",
-        "思维导图",
-        "英文读写能力"
-      ],
-      "posted_at": "2026-12-09T18:10:48.474000",
-      "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-22T19:23:53.225550"
-    },
-    {
-      "id": 1209118,
-      "title": "冬季实习-试验室认证支持（NLA）-实习生",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7717485027701213483/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "体系工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "车辆工程",
-        "工程管理",
-        "工业工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上，工业工程、车辆工程、项目管理/工程管理等相关理工科专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "跨部门沟通协调和团队协作的能力",
-        "项目管理工具（甘特图，WBS，时间线，状态表，HOQ,和思维导图等）",
-        "英文读写能力",
-        "沟通能力"
-      ],
-      "posted_at": "2026-12-09T18:10:48.474000",
-      "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-22T19:23:02.636438"
+      "last_seen_at": "2026-12-23T21:52:45.994606"
     },
     {
       "id": 1201766,
@@ -2146,7 +2359,7 @@
       ],
       "posted_at": "2026-12-09T17:31:05.770000",
       "first_seen_at": "2026-12-10T19:13:57.496489",
-      "last_seen_at": "2026-12-22T19:23:11.023973"
+      "last_seen_at": "2026-12-23T19:17:12.401192"
     },
     {
       "id": 1200228,
@@ -2199,7 +2412,7 @@
       ],
       "posted_at": "2026-12-09T08:59:57",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-22T19:53:30.301099"
+      "last_seen_at": "2026-12-23T20:01:33.079419"
     },
     {
       "id": 1200230,
@@ -2257,7 +2470,7 @@
       ],
       "posted_at": "2026-12-09T08:56:27",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-22T19:53:30.301099"
+      "last_seen_at": "2026-12-23T20:01:33.079419"
     },
     {
       "id": 1200231,
@@ -2311,7 +2524,7 @@
       ],
       "posted_at": "2026-12-09T08:53:23",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-22T19:53:30.301099"
+      "last_seen_at": "2026-12-23T20:01:33.079419"
     },
     {
       "id": 1200232,
@@ -2363,7 +2576,7 @@
       ],
       "posted_at": "2026-12-09T08:31:33",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-22T19:53:30.301099"
+      "last_seen_at": "2026-12-23T20:01:33.079419"
     },
     {
       "id": 1199231,
@@ -2409,7 +2622,7 @@
       "skills": [],
       "posted_at": "2026-12-09T08:01:13",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-22T19:26:38.936535"
+      "last_seen_at": "2026-12-23T19:26:43.957866"
     },
     {
       "id": 1201284,
@@ -2467,7 +2680,7 @@
       ],
       "posted_at": "2026-12-09T02:47:56",
       "first_seen_at": "2026-12-09T21:50:06.812354",
-      "last_seen_at": "2026-12-22T20:44:44.428691"
+      "last_seen_at": "2026-12-23T20:36:59.575244"
     },
     {
       "id": 1197551,
@@ -2521,7 +2734,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-22T20:37:17.655400"
+      "last_seen_at": "2026-12-23T20:32:04.057015"
     },
     {
       "id": 1194257,
@@ -2574,7 +2787,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-22T19:06:21.442536"
+      "last_seen_at": "2026-12-23T19:05:06.874664"
     },
     {
       "id": 1197553,
@@ -2626,7 +2839,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-22T20:37:17.655400"
+      "last_seen_at": "2026-12-23T20:32:04.057015"
     },
     {
       "id": 1194259,
@@ -2678,7 +2891,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-22T19:06:21.442536"
+      "last_seen_at": "2026-12-23T19:05:06.874664"
     },
     {
       "id": 1197554,
@@ -2734,14 +2947,14 @@
       ],
       "posted_at": "2026-12-07T08:50:11",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-22T20:37:17.655400"
+      "last_seen_at": "2026-12-23T20:32:04.057015"
     },
     {
       "id": 1197736,
       "title": "170304-数字能源研发四部-硬件测试工程师（实习生）-西安",
       "company": "中兴通讯",
       "brand": "中兴通讯",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2J5d9D4uvqhR4Ehb4y2Ac1ha.png",
       "company_tags": [
         "listed"
       ],
@@ -2784,7 +2997,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:18:43",
       "first_seen_at": "2026-12-08T20:16:08.099916",
-      "last_seen_at": "2026-12-22T21:20:52.759743"
+      "last_seen_at": "2026-12-23T21:14:52.393996"
     },
     {
       "id": 1191832,
@@ -2849,62 +3062,7 @@
       ],
       "posted_at": "2026-12-03T22:31:18.902000",
       "first_seen_at": "2026-12-04T19:07:13.533825",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
-    },
-    {
-      "id": 1191405,
-      "title": "硬件测试实习生",
-      "company": "卧安机器人",
-      "brand": "卧安机器人",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rvuop2Gk5jG3UXJrQJCLtK.png",
-      "company_tags": [
-        "foreign",
-        "listed"
-      ],
-      "url": "https://woanhome.zhiye.com/intern/detail?jobAdId=ac23c35c-35a7-4f01-9abd-d2770cc7be59",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质量管理/测试工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "统计学",
-        "工学",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统计学、计算机、通讯、电子类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-03T07:03:05",
-      "first_seen_at": "2026-12-03T19:45:16.383998",
-      "last_seen_at": "2026-12-13T22:26:28.148155"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1185061,
@@ -2955,7 +3113,7 @@
       ],
       "posted_at": "2026-12-02T18:38:40",
       "first_seen_at": "2026-12-03T16:16:54.719790",
-      "last_seen_at": "2026-12-22T19:16:00.119673"
+      "last_seen_at": "2026-12-23T19:16:26.615527"
     },
     {
       "id": 1191386,
@@ -3015,7 +3173,7 @@
       ],
       "posted_at": "2026-12-02T03:40:48",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-22T22:18:52.789074"
+      "last_seen_at": "2026-12-23T22:20:35.774064"
     },
     {
       "id": 1191382,
@@ -3071,7 +3229,7 @@
       ],
       "posted_at": "2026-12-02T03:40:48",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-22T22:18:52.789074"
+      "last_seen_at": "2026-12-23T22:20:35.774064"
     },
     {
       "id": 1188695,
@@ -3179,7 +3337,7 @@
       ],
       "posted_at": "2026-12-01T00:43:00.223000",
       "first_seen_at": "2026-12-03T16:30:02.339887",
-      "last_seen_at": "2026-12-22T19:19:32.875833"
+      "last_seen_at": "2026-12-23T19:21:36.153566"
     },
     {
       "id": 1188565,
@@ -3226,7 +3384,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1182562,
@@ -3285,7 +3443,7 @@
       ],
       "posted_at": "2026-11-30T03:39:15.677000",
       "first_seen_at": "2026-11-30T21:00:02.067114",
-      "last_seen_at": "2026-12-22T19:19:09.584974"
+      "last_seen_at": "2026-12-23T19:21:24.049789"
     },
     {
       "id": 1178384,
@@ -3341,7 +3499,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     },
     {
       "id": 1178377,
@@ -3388,7 +3546,7 @@
       "skills": [],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     },
     {
       "id": 1178352,
@@ -3442,7 +3600,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     },
     {
       "id": 1178307,
@@ -3489,7 +3647,7 @@
       "skills": [],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     },
     {
       "id": 1175369,
@@ -3543,7 +3701,7 @@
       "skills": [],
       "posted_at": "2026-11-26T09:39:18",
       "first_seen_at": "2026-11-26T20:39:52.771261",
-      "last_seen_at": "2026-12-22T20:16:32.152136"
+      "last_seen_at": "2026-12-23T20:12:02.310059"
     },
     {
       "id": 1173205,
@@ -3595,7 +3753,7 @@
       ],
       "posted_at": "2026-11-26T01:07:36.783575",
       "first_seen_at": "2026-11-25T22:18:35.749819",
-      "last_seen_at": "2026-12-22T21:30:26.853549"
+      "last_seen_at": "2026-12-23T21:32:51.958790"
     },
     {
       "id": 1174324,
@@ -3650,7 +3808,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:15:41.801994",
-      "last_seen_at": "2026-12-22T19:09:02.329708"
+      "last_seen_at": "2026-12-23T19:11:12.097745"
     },
     {
       "id": 1174320,
@@ -3705,14 +3863,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:15:41.801994",
-      "last_seen_at": "2026-12-22T19:09:02.329708"
+      "last_seen_at": "2026-12-23T19:11:12.097745"
     },
     {
       "id": 1174282,
       "title": "萤石网络-射频实习生-杭州",
       "company": "海康威视",
       "brand": "海康威视",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/34blyO3w2UdeZZJQA4kFIDN.png",
       "company_tags": [
         "listed"
       ],
@@ -3760,7 +3918,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:05:40.856801",
-      "last_seen_at": "2026-12-22T19:29:10.391505"
+      "last_seen_at": "2026-12-23T19:29:12.404559"
     },
     {
       "id": 1172592,
@@ -3816,7 +3974,7 @@
       ],
       "posted_at": "2026-11-25T17:22:41",
       "first_seen_at": "2026-11-25T21:05:38.802089",
-      "last_seen_at": "2026-12-22T20:17:52.920829"
+      "last_seen_at": "2026-12-23T20:13:56.179603"
     },
     {
       "id": 1172631,
@@ -3875,7 +4033,7 @@
       ],
       "posted_at": "2026-11-25T14:41:59",
       "first_seen_at": "2026-11-25T21:09:38.565800",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1172437,
@@ -3933,67 +4091,7 @@
       ],
       "posted_at": "2026-11-25T14:05:45",
       "first_seen_at": "2026-11-25T20:52:46.607468",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
-    },
-    {
-      "id": 1167711,
-      "title": "27届-质量实习生",
-      "company": "法雷奥汽车内部控制（上海）有限公司",
-      "brand": "法雷奥汽车内部控制",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3zfpCq2UnPSM4lRhCn3Cz7C7.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=7204",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "汽车质量工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机械类",
-        "车辆工程"
-      ],
-      "graduation_requirement": "27届-质量实习生\n2027届研究生学历，机械制造、车辆工程等理工科专业；",
-      "major_requirement": "2027届研究生学历，机械制造、车辆工程等理工科专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件",
-        "AI工具",
-        "问题解决能力",
-        "CET-4",
-        "英语可交流"
-      ],
-      "posted_at": "2026-11-24T16:30:00",
-      "first_seen_at": "2026-11-24T19:25:59.387520",
-      "last_seen_at": "2026-12-22T20:57:12.323283"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     }
   ]
 }
