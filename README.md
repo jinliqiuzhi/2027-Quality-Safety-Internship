@@ -1,8 +1,8 @@
 # 2027 质量安全实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的质量安全方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **64** 个，每天自动更新。
+最近 30 天企业官网新发布的质量安全方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **61** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>64</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_internship">锦鲤求职 · 质量安全实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>61</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_internship">锦鲤求职 · 质量安全实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_internship">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [质量管理/测试工程师](#质量管理测试工程师)（31）
-- [质检员](#质检员)（14）
+- [质量管理/测试工程师](#质量管理测试工程师)（29）
+- [质检员](#质检员)（13）
 - [可靠度工程师](#可靠度工程师)（4）
 - [体系工程师](#体系工程师)（3）
 - [产品认证工程师](#产品认证工程师)（2）
@@ -52,7 +52,6 @@
 | **东莞市联光科技** | **[工艺改善储干/实习生](https://jinliqiuzhi.com/jobs/1220649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-22 | — |
 | **经纬恒润研究开发** | **[软件测试实习生](https://jinliqiuzhi.com/jobs/1218855.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 天津 | 2026-12-18 | — |
 | **Cummins** | **[Supplier Quality Intern](https://jinliqiuzhi.com/jobs/1213296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-17 | — |
-| **Momenta** | **[硅后验证实习生](https://jinliqiuzhi.com/jobs/1213589.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 上海 | 2026-12-17 | — |
 | **禾赛** | **[来料质量实习生](https://jinliqiuzhi.com/jobs/1211272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 杭州 | 2026-12-16 | — |
 | **广和通** | **[硬件测试实习生(J14432)](https://jinliqiuzhi.com/jobs/1210215.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 西安 | 2026-12-15 | — |
 | **法雷奥新能源汽车** | **[测试技术员实习生](https://jinliqiuzhi.com/jobs/1208085.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-14 | — |
@@ -73,7 +72,6 @@
 | ↳ | **[实习生-安全测试及拆解管理](https://jinliqiuzhi.com/jobs/1194259.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡 | 2026-12-07 | — |
 | ↳ | **[实习生-机械振动测试](https://jinliqiuzhi.com/jobs/1197554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡 | 2026-12-07 | — |
 | **中兴通讯** | **[170304-数字能源研发四部-硬件测试工程师（实习生）-西安](https://jinliqiuzhi.com/jobs/1197736.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 西安 | 2026-12-07 | — |
-| **Momenta** | **[相机图像测试实习生](https://jinliqiuzhi.com/jobs/1185765.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 苏州 | 2026-12-01 | — |
 | **小米** | **[热管理系统测试工程师-实习](https://jinliqiuzhi.com/jobs/1182562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-11-30 | — |
 
 ## 质检员
@@ -87,7 +85,6 @@
 | **吉利科技集团** | **[IQC实习生](https://jinliqiuzhi.com/jobs/1220970.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 台州 | 2026-12-22 | — |
 | ↳ | **[IQC实习生](https://jinliqiuzhi.com/jobs/1219900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 台州 | 2026-12-22 | — |
 | **礼来** | **[Quality Intern](https://jinliqiuzhi.com/jobs/1215028.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 苏州 | 2026-12-17 | — |
-| **健合集团** | **[质量检测实习生9327](https://jinliqiuzhi.com/jobs/1207015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | — | 2026-12-14 | — |
 | **法雷奥新能源汽车** | **[质量技术员实习生](https://jinliqiuzhi.com/jobs/1208090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 深圳 | 2026-12-14 | — |
 | **成都百兴世纪人力资源管理** | **[品控 / 质检员（食品方向）](https://jinliqiuzhi.com/jobs/1208062.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 遂宁 | 2026-12-14 | — |
 | **GE HEALTHCARE** | **[QC Intern](https://jinliqiuzhi.com/jobs/1207301.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 上海 | 2026-12-14 | — |

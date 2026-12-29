@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
     {
       "id": 1226453,
@@ -48,7 +48,7 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1226429,
@@ -93,7 +93,7 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1225069,
@@ -161,7 +161,7 @@
       ],
       "posted_at": "2026-12-24T06:35:38",
       "first_seen_at": "2026-12-24T21:44:32.322008",
-      "last_seen_at": "2026-12-27T21:30:33.457513"
+      "last_seen_at": "2026-12-28T21:42:34.691972"
     },
     {
       "id": 1224453,
@@ -211,7 +211,7 @@
       ],
       "posted_at": "2026-12-24T02:06:32",
       "first_seen_at": "2026-12-24T20:32:03.581860",
-      "last_seen_at": "2026-12-27T22:32:49.223008"
+      "last_seen_at": "2026-12-28T20:47:35.352615"
     },
     {
       "id": 1223301,
@@ -273,7 +273,7 @@
       ],
       "posted_at": "2026-12-23T10:13:48",
       "first_seen_at": "2026-12-23T21:38:23.148005",
-      "last_seen_at": "2026-12-27T21:26:23.712396"
+      "last_seen_at": "2026-12-28T21:38:22.785189"
     },
     {
       "id": 1222404,
@@ -322,7 +322,7 @@
       ],
       "posted_at": "2026-12-23T03:42:04",
       "first_seen_at": "2026-12-23T20:01:02.308307",
-      "last_seen_at": "2026-12-27T21:03:07.204021"
+      "last_seen_at": "2026-12-28T20:01:05.659194"
     },
     {
       "id": 1222687,
@@ -379,7 +379,7 @@
       ],
       "posted_at": "2026-12-23T01:34:59",
       "first_seen_at": "2026-12-23T20:36:18.835914",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1223391,
@@ -439,7 +439,7 @@
       ],
       "posted_at": "2026-12-23T00:56:20",
       "first_seen_at": "2026-12-23T22:10:23.627417",
-      "last_seen_at": "2026-12-27T22:08:23.286791"
+      "last_seen_at": "2026-12-28T22:12:25.086566"
     },
     {
       "id": 1222562,
@@ -492,7 +492,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:20:44.541718",
-      "last_seen_at": "2026-12-27T20:27:43.498870"
+      "last_seen_at": "2026-12-28T20:08:30.069060"
     },
     {
       "id": 1222556,
@@ -545,7 +545,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:20:44.541718",
-      "last_seen_at": "2026-12-27T20:27:43.498870"
+      "last_seen_at": "2026-12-28T20:08:30.069060"
     },
     {
       "id": 1221535,
@@ -598,7 +598,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:03:22.781304",
-      "last_seen_at": "2026-12-27T19:03:18.165291"
+      "last_seen_at": "2026-12-28T19:03:23.015970"
     },
     {
       "id": 1220649,
@@ -653,7 +653,7 @@
       ],
       "posted_at": "2026-12-22T09:16:07",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1220970,
@@ -705,14 +705,14 @@
       ],
       "posted_at": "2026-12-22T09:00:32",
       "first_seen_at": "2026-12-22T20:48:45.613172",
-      "last_seen_at": "2026-12-27T23:05:19.399554"
+      "last_seen_at": "2026-12-28T20:54:07.524530"
     },
     {
       "id": 1219900,
       "title": "IQC实习生",
       "company": "吉利科技集团",
       "brand": "吉利科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHRMK2ty3ZOl2ZV4wdpNk.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3FMk1g3EgWQi2qs0t247Ar4n.jpg",
       "company_tags": [
         "listed"
       ],
@@ -759,7 +759,7 @@
       ],
       "posted_at": "2026-12-22T09:00:32",
       "first_seen_at": "2026-12-22T19:17:29.464226",
-      "last_seen_at": "2026-12-27T19:23:54.370065"
+      "last_seen_at": "2026-12-28T19:15:11.778510"
     },
     {
       "id": 1218090,
@@ -807,7 +807,7 @@
       ],
       "posted_at": "2026-12-21T02:32:08",
       "first_seen_at": "2026-12-21T19:53:02.612564",
-      "last_seen_at": "2026-12-27T20:42:04.260568"
+      "last_seen_at": "2026-12-28T19:51:13.665044"
     },
     {
       "id": 1220651,
@@ -859,7 +859,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1216392,
@@ -914,7 +914,7 @@
       ],
       "posted_at": "2026-12-18T05:09:13",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-27T23:58:42.865234"
+      "last_seen_at": "2026-12-28T21:08:56.331769"
     },
     {
       "id": 1218855,
@@ -970,7 +970,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1214940,
@@ -1027,7 +1027,7 @@
       ],
       "posted_at": "2026-12-17T05:17:21",
       "first_seen_at": "2026-12-17T22:10:21.653424",
-      "last_seen_at": "2026-12-27T22:24:34.480530"
+      "last_seen_at": "2026-12-28T22:24:58.907798"
     },
     {
       "id": 1213296,
@@ -1082,70 +1082,7 @@
       ],
       "posted_at": "2026-12-16T23:42:10",
       "first_seen_at": "2026-12-17T19:10:40.059526",
-      "last_seen_at": "2026-12-27T19:10:59.114788"
-    },
-    {
-      "id": 1213589,
-      "title": "硅后验证实习生",
-      "company": "Momenta",
-      "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://momenta.jobs.feishu.cn/campus/position/7720095432999323913/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质量管理/测试工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "通信工程",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "211本科及以上学历，电子，通信，计算机等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "lt1",
-      "experience_requirement": "有过电子设计/嵌入式软件实习经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "模电、数电、电路基础",
-        "PLL接口",
-        "I2C/SPI等中低速接口",
-        "示波器、万用表、程控电源等设备",
-        "EDA工具进行电路设计（如Cadence）",
-        "编程能力",
-        "python 或 C",
-        "阅读英文文档"
-      ],
-      "posted_at": "2026-12-16T18:38:47.759000",
-      "first_seen_at": "2026-12-17T19:19:39.756672",
-      "last_seen_at": "2026-12-27T19:23:32.954576"
+      "last_seen_at": "2026-12-28T19:11:24.200167"
     },
     {
       "id": 1213888,
@@ -1193,14 +1130,14 @@
       ],
       "posted_at": "2026-12-16T17:10:27.930000",
       "first_seen_at": "2026-12-17T19:28:20.613668",
-      "last_seen_at": "2026-12-27T19:45:02.069960"
+      "last_seen_at": "2026-12-28T20:07:00.916060"
     },
     {
       "id": 1215028,
       "title": "Quality Intern",
       "company": "礼来",
       "brand": "礼来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/KcehqEYvnunRft33rVDas.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3oqcse27GGJg48WH6G3gA43N.png",
       "company_tags": [
         "foreign"
       ],
@@ -1308,7 +1245,7 @@
       ],
       "posted_at": "2026-12-15T23:41:10.215000",
       "first_seen_at": "2026-12-16T19:15:45.315966",
-      "last_seen_at": "2026-12-27T19:21:00.872612"
+      "last_seen_at": "2026-12-28T19:18:25.257372"
     },
     {
       "id": 1211827,
@@ -1360,14 +1297,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:52:58.716317",
-      "last_seen_at": "2026-12-27T20:12:56.286166"
+      "last_seen_at": "2026-12-28T19:52:59.433563"
     },
     {
       "id": 1210215,
       "title": "硬件测试实习生(J14432)",
       "company": "广和通",
       "brand": "广和通",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1X85U8vS6RV24rzTX4D23aW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3qsPNs2fToOb4fQrBE1Rk8pw.png",
       "company_tags": [
         "listed"
       ],
@@ -1426,7 +1363,7 @@
       ],
       "posted_at": "2026-12-15T09:49:44",
       "first_seen_at": "2026-12-15T20:50:21.504749",
-      "last_seen_at": "2026-12-27T20:28:24.335265"
+      "last_seen_at": "2026-12-28T20:56:22.870995"
     },
     {
       "id": 1208246,
@@ -1472,57 +1409,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:44:30",
       "first_seen_at": "2026-12-14T21:38:43.256026",
-      "last_seen_at": "2026-12-27T21:40:42.912926"
-    },
-    {
-      "id": 1207015,
-      "title": "质量检测实习生9327",
-      "company": "健合集团",
-      "brand": "健合集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ym2aD1ilBjG3KOUyX2748aG.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hhgroup/164490#/job/67c7457f-b96f-4076-88ae-c4f5e4a4beb1",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质检员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "食品科学与工程类",
-        "食品质量与安全",
-        "药学"
-      ],
-      "graduation_requirement": "在校大三，大四或研究生，食品、药学、生化或相关专业。",
-      "major_requirement": "食品、药学、生化或相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "理化检验原理和技术",
-        "质量体系",
-        "相关国家法律法规和行业标准",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-14T05:59:30",
-      "first_seen_at": "2026-12-14T19:41:41.093924",
-      "last_seen_at": "2026-12-27T20:41:18.115202"
+      "last_seen_at": "2026-12-28T21:50:27.158460"
     },
     {
       "id": 1208090,
@@ -1578,7 +1465,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-27T19:21:36.228991"
+      "last_seen_at": "2026-12-28T21:18:24.807732"
     },
     {
       "id": 1208087,
@@ -1640,7 +1527,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-27T19:21:36.228991"
+      "last_seen_at": "2026-12-28T21:18:24.807732"
     },
     {
       "id": 1208085,
@@ -1699,7 +1586,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-27T19:21:36.228991"
+      "last_seen_at": "2026-12-28T21:18:24.807732"
     },
     {
       "id": 1208083,
@@ -1756,7 +1643,7 @@
       ],
       "posted_at": "2026-12-14T03:05:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-27T19:21:36.228991"
+      "last_seen_at": "2026-12-28T21:18:24.807732"
     },
     {
       "id": 1206543,
@@ -1828,7 +1715,7 @@
       ],
       "posted_at": "2026-12-13T22:43:42.562000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1206629,
@@ -1888,7 +1775,7 @@
       ],
       "posted_at": "2026-12-13T19:20:06.001000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-27T19:24:03.911465"
+      "last_seen_at": "2026-12-28T19:21:39.055812"
     },
     {
       "id": 1206627,
@@ -1948,14 +1835,14 @@
       ],
       "posted_at": "2026-12-13T19:19:58.284000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-27T19:24:03.911465"
+      "last_seen_at": "2026-12-28T19:21:39.055812"
     },
     {
       "id": 1208235,
       "title": "实习生，安全服务Intern, Safety Services",
       "company": "华特迪士尼",
       "brand": "华特迪士尼",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/43V2LZ2qtOTG1bz6Y11oKCjp.jpg",
       "company_tags": [
         "foreign",
         "listed"
@@ -2003,7 +1890,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:36:20.082887",
-      "last_seen_at": "2026-12-27T20:46:40.135562"
+      "last_seen_at": "2026-12-28T20:44:49.127262"
     },
     {
       "id": 1208062,
@@ -2058,7 +1945,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1207301,
@@ -2109,7 +1996,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:07:36.680165",
-      "last_seen_at": "2026-12-27T20:13:13.542012"
+      "last_seen_at": "2026-12-28T19:53:20.799592"
     },
     {
       "id": 1206463,
@@ -2166,7 +2053,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:08:54.305449",
-      "last_seen_at": "2026-12-27T19:34:34.062538"
+      "last_seen_at": "2026-12-28T19:10:45.486642"
     },
     {
       "id": 1203790,
@@ -2225,7 +2112,7 @@
       ],
       "posted_at": "2026-12-11T03:35:56",
       "first_seen_at": "2026-12-11T17:42:57.948189",
-      "last_seen_at": "2026-12-27T20:44:22.306463"
+      "last_seen_at": "2026-12-28T21:12:23.817061"
     },
     {
       "id": 1205082,
@@ -2269,7 +2156,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-27T20:47:04.092331"
+      "last_seen_at": "2026-12-28T20:49:01.748253"
     },
     {
       "id": 1203988,
@@ -2320,7 +2207,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-27T19:34:34.062538"
+      "last_seen_at": "2026-12-28T19:10:45.486642"
     },
     {
       "id": 1205734,
@@ -2387,7 +2274,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-27T21:46:27.676386"
+      "last_seen_at": "2026-12-28T21:54:46.924739"
     },
     {
       "id": 1205731,
@@ -2452,7 +2339,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-27T21:46:27.676386"
+      "last_seen_at": "2026-12-28T21:54:46.924739"
     },
     {
       "id": 1205736,
@@ -2518,7 +2405,7 @@
       ],
       "posted_at": "2026-12-10T08:46:14",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-27T21:46:27.676386"
+      "last_seen_at": "2026-12-28T21:54:46.924739"
     },
     {
       "id": 1201766,
@@ -2570,7 +2457,7 @@
       ],
       "posted_at": "2026-12-09T17:31:05.770000",
       "first_seen_at": "2026-12-10T19:13:57.496489",
-      "last_seen_at": "2026-12-27T19:21:42.196922"
+      "last_seen_at": "2026-12-28T19:21:12.203432"
     },
     {
       "id": 1200228,
@@ -2623,7 +2510,7 @@
       ],
       "posted_at": "2026-12-09T08:59:57",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-27T19:29:17.322572"
+      "last_seen_at": "2026-12-28T19:59:30.754246"
     },
     {
       "id": 1200230,
@@ -2681,7 +2568,7 @@
       ],
       "posted_at": "2026-12-09T08:56:27",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-27T19:29:17.322572"
+      "last_seen_at": "2026-12-28T19:59:30.754246"
     },
     {
       "id": 1200231,
@@ -2735,7 +2622,7 @@
       ],
       "posted_at": "2026-12-09T08:53:23",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-27T19:29:17.322572"
+      "last_seen_at": "2026-12-28T19:59:30.754246"
     },
     {
       "id": 1200232,
@@ -2787,7 +2674,7 @@
       ],
       "posted_at": "2026-12-09T08:31:33",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-27T19:29:17.322572"
+      "last_seen_at": "2026-12-28T19:59:30.754246"
     },
     {
       "id": 1199231,
@@ -2833,7 +2720,7 @@
       "skills": [],
       "posted_at": "2026-12-09T08:01:13",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-27T19:59:40.915935"
+      "last_seen_at": "2026-12-28T19:28:54.514212"
     },
     {
       "id": 1201284,
@@ -2891,7 +2778,7 @@
       ],
       "posted_at": "2026-12-09T02:47:56",
       "first_seen_at": "2026-12-09T21:50:06.812354",
-      "last_seen_at": "2026-12-27T22:31:53.037672"
+      "last_seen_at": "2026-12-28T20:35:00.902037"
     },
     {
       "id": 1197551,
@@ -2945,7 +2832,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-27T22:50:49.842129"
+      "last_seen_at": "2026-12-28T20:42:46.467593"
     },
     {
       "id": 1194257,
@@ -2998,7 +2885,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-27T19:14:39.570795"
+      "last_seen_at": "2026-12-28T19:05:33.728408"
     },
     {
       "id": 1197553,
@@ -3050,7 +2937,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-27T22:50:49.842129"
+      "last_seen_at": "2026-12-28T20:42:46.467593"
     },
     {
       "id": 1194259,
@@ -3102,7 +2989,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-27T19:14:39.570795"
+      "last_seen_at": "2026-12-28T19:05:33.728408"
     },
     {
       "id": 1197554,
@@ -3158,7 +3045,7 @@
       ],
       "posted_at": "2026-12-07T08:50:11",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-27T22:50:49.842129"
+      "last_seen_at": "2026-12-28T20:42:46.467593"
     },
     {
       "id": 1197736,
@@ -3208,7 +3095,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:18:43",
       "first_seen_at": "2026-12-08T20:16:08.099916",
-      "last_seen_at": "2026-12-28T00:08:02.958664"
+      "last_seen_at": "2026-12-28T21:23:19.530880"
     },
     {
       "id": 1191832,
@@ -3273,7 +3160,7 @@
       ],
       "posted_at": "2026-12-03T22:31:18.902000",
       "first_seen_at": "2026-12-04T19:07:13.533825",
-      "last_seen_at": "2026-12-27T19:15:50.749656"
+      "last_seen_at": "2026-12-28T19:14:50.893718"
     },
     {
       "id": 1191386,
@@ -3333,7 +3220,7 @@
       ],
       "posted_at": "2026-12-02T03:40:48",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-27T22:24:34.480530"
+      "last_seen_at": "2026-12-28T22:24:58.907798"
     },
     {
       "id": 1191382,
@@ -3389,62 +3276,7 @@
       ],
       "posted_at": "2026-12-02T03:40:48",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-27T22:24:34.480530"
-    },
-    {
-      "id": 1185765,
-      "title": "相机图像测试实习生",
-      "company": "Momenta",
-      "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://momenta.jobs.feishu.cn/intern/position/7714252198901795099/detail",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质量管理/测试工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "理学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "光学专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "相机工作原理"
-      ],
-      "posted_at": "2026-12-01T00:43:00.223000",
-      "first_seen_at": "2026-12-03T16:30:02.339887",
-      "last_seen_at": "2026-12-27T19:22:58.152034"
+      "last_seen_at": "2026-12-28T22:24:58.907798"
     },
     {
       "id": 1188565,
@@ -3491,7 +3323,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1182562,
@@ -3550,7 +3382,7 @@
       ],
       "posted_at": "2026-11-30T03:39:15.677000",
       "first_seen_at": "2026-11-30T21:00:02.067114",
-      "last_seen_at": "2026-12-27T19:24:03.911465"
+      "last_seen_at": "2026-12-28T19:21:39.055812"
     }
   ]
 }
