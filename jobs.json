@@ -1,7 +1,122 @@
 {
-  "updated": "2026-12-31",
-  "from": "2026-12-02",
+  "updated": "2027-01-01",
+  "from": "2026-12-03",
   "jobs": [
+    {
+      "id": 1234051,
+      "title": "项目质量实习生",
+      "company": "法雷奥市光（中国）车灯有限公司",
+      "brand": "法雷奥市光车灯",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3zfpCq2UnPSM4lRhCn3Cz7C7.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://valeo.gllue.com/portal/portalposition/detail?id=5344",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "汽车质量工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "管理科学与工程类"
+      ],
+      "graduation_requirement": "大三、研一研二在读，机械，工程类，管理类相关专业优先；",
+      "major_requirement": "大三、研一研二在读，机械，工程类，管理类相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级及以上",
+        "读写"
+      ],
+      "posted_at": "2026-12-31T08:32:00",
+      "first_seen_at": "2026-12-31T20:56:46.723257",
+      "last_seen_at": "2026-12-31T20:58:35.885751"
+    },
+    {
+      "id": 1233195,
+      "title": "质量工程师-实习-2027届",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7725020230711281961/detail",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "质量管理/测试工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "社会学",
+        "统计学",
+        "电子科学与技术",
+        "通信工程",
+        "电子信息科学与技术"
+      ],
+      "graduation_requirement": "质量工程师-实习-2027届",
+      "major_requirement": "电子信息科学、通信工程、电子科学与技术、统计学、社会学、人机交互等质量相关的专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语交流能力"
+      ],
+      "posted_at": "2026-12-30T01:05:21.025000",
+      "first_seen_at": "2026-12-31T19:24:04.868143",
+      "last_seen_at": "2026-12-31T19:25:31.830713"
+    },
     {
       "id": 1230819,
       "title": "微生物检测实习生（6个月培养，可转正）",
@@ -55,7 +170,7 @@
       ],
       "posted_at": "2026-12-29T09:00:59",
       "first_seen_at": "2026-12-29T21:43:28.318877",
-      "last_seen_at": "2026-12-30T21:29:57.729398"
+      "last_seen_at": "2026-12-31T21:54:50.335273"
     },
     {
       "id": 1229921,
@@ -101,78 +216,7 @@
       ],
       "posted_at": "2026-12-29T08:32:24",
       "first_seen_at": "2026-12-29T19:51:13.934500",
-      "last_seen_at": "2026-12-30T19:52:49.051260"
-    },
-    {
-      "id": 1230079,
-      "title": "质量工程实习生（供应商质量管理，深圳，2027实习）",
-      "company": "Beijing Century Joyo Information Technology Co., Ltd. Shenzhen Branch",
-      "brand": "Beijing Century Joyo Information Technology Co., Ltd. Shenzhen Branch",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3REhoC1rhSY620N21541kH2o.jpg",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://www.amazon.jobs/zh/jobs/10638359/2027",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质量管理/测试工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "毕业时间：2027年10月至2028年9月之间毕业\nGraduating between Nov 2027 and Sep 2028, currently pursuing a Bachelor’s or Master’s in Industrial / Manufacturing / Quality Engineering, Mechanical Engineering, Computer Science, Data Science, Mathematics, Business Analytics, Information Management or similar;",
-      "major_requirement": "Graduating between Nov 2027 and Sep 2028, currently pursuing a Bachelor’s or Master’s in Industrial / Manufacturing / Quality Engineering, Mechanical Engineering, Computer Science, Data Science, Mathematics, Business Analytics, Information Management or similar;",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "fluent English",
-        "fluent Mandarin",
-        "SQL",
-        "data analysis",
-        "Python",
-        "building applications with LLMs（prompting、API calls、tool use 等）",
-        "AI coding assistants",
-        "root cause analysis",
-        "8D",
-        "FMEA",
-        "SPC",
-        "Six Sigma",
-        "OEE",
-        "VSM",
-        "closed loop agentic workflow design（issue detection and validation、tool/API calling and multi-agent orchestration、automated resolution and outcome verification）",
-        "statistical functions（probability、hypothesis testing、regression）"
-      ],
-      "posted_at": "2026-12-28T16:00:00",
-      "first_seen_at": "2026-12-29T20:08:59.592935",
-      "last_seen_at": "2026-12-30T20:02:26.470770"
+      "last_seen_at": "2026-12-31T20:47:17.908928"
     },
     {
       "id": 1226453,
@@ -220,7 +264,7 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1226429,
@@ -265,7 +309,7 @@
       "skills": [],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1225069,
@@ -333,7 +377,7 @@
       ],
       "posted_at": "2026-12-24T06:35:38",
       "first_seen_at": "2026-12-24T21:44:32.322008",
-      "last_seen_at": "2026-12-30T21:34:33.907264"
+      "last_seen_at": "2026-12-31T21:58:43.600388"
     },
     {
       "id": 1224453,
@@ -383,7 +427,7 @@
       ],
       "posted_at": "2026-12-24T02:06:32",
       "first_seen_at": "2026-12-24T20:32:03.581860",
-      "last_seen_at": "2026-12-30T20:46:57.694243"
+      "last_seen_at": "2026-12-31T23:16:02.533758"
     },
     {
       "id": 1222404,
@@ -432,7 +476,7 @@
       ],
       "posted_at": "2026-12-23T03:42:04",
       "first_seen_at": "2026-12-23T20:01:02.308307",
-      "last_seen_at": "2026-12-30T20:00:24.256875"
+      "last_seen_at": "2026-12-31T20:59:31.030348"
     },
     {
       "id": 1222687,
@@ -489,7 +533,7 @@
       ],
       "posted_at": "2026-12-23T01:34:59",
       "first_seen_at": "2026-12-23T20:36:18.835914",
-      "last_seen_at": "2026-12-30T20:31:06.100171"
+      "last_seen_at": "2026-12-31T22:37:21.804890"
     },
     {
       "id": 1223391,
@@ -549,7 +593,7 @@
       ],
       "posted_at": "2026-12-23T00:56:20",
       "first_seen_at": "2026-12-23T22:10:23.627417",
-      "last_seen_at": "2026-12-30T22:06:23.074249"
+      "last_seen_at": "2026-12-31T22:31:11.796802"
     },
     {
       "id": 1222562,
@@ -602,7 +646,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:20:44.541718",
-      "last_seen_at": "2026-12-30T20:43:45.313172"
+      "last_seen_at": "2026-12-31T20:41:07.024946"
     },
     {
       "id": 1222556,
@@ -655,7 +699,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T20:20:44.541718",
-      "last_seen_at": "2026-12-30T20:43:45.313172"
+      "last_seen_at": "2026-12-31T20:41:07.024946"
     },
     {
       "id": 1221535,
@@ -708,7 +752,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:03:22.781304",
-      "last_seen_at": "2026-12-30T19:03:22.584528"
+      "last_seen_at": "2026-12-31T19:03:23.258428"
     },
     {
       "id": 1220649,
@@ -763,7 +807,7 @@
       ],
       "posted_at": "2026-12-22T09:16:07",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1220970,
@@ -815,7 +859,7 @@
       ],
       "posted_at": "2026-12-22T09:00:32",
       "first_seen_at": "2026-12-22T20:48:45.613172",
-      "last_seen_at": "2026-12-30T20:57:41.098084"
+      "last_seen_at": "2026-12-31T23:47:14.387243"
     },
     {
       "id": 1219900,
@@ -869,7 +913,7 @@
       ],
       "posted_at": "2026-12-22T09:00:32",
       "first_seen_at": "2026-12-22T19:17:29.464226",
-      "last_seen_at": "2026-12-30T19:15:13.773551"
+      "last_seen_at": "2026-12-31T19:23:56.898183"
     },
     {
       "id": 1218090,
@@ -917,7 +961,7 @@
       ],
       "posted_at": "2026-12-21T02:32:08",
       "first_seen_at": "2026-12-21T19:53:02.612564",
-      "last_seen_at": "2026-12-30T19:52:49.051260"
+      "last_seen_at": "2026-12-31T20:47:17.908928"
     },
     {
       "id": 1220651,
@@ -969,7 +1013,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1216392,
@@ -1024,7 +1068,7 @@
       ],
       "posted_at": "2026-12-18T05:09:13",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-30T21:11:12.250812"
+      "last_seen_at": "2027-01-01T00:19:01.479497"
     },
     {
       "id": 1218855,
@@ -1080,7 +1124,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T20:28:53.725168"
     },
     {
       "id": 1214940,
@@ -1137,7 +1181,7 @@
       ],
       "posted_at": "2026-12-17T05:17:21",
       "first_seen_at": "2026-12-17T22:10:21.653424",
-      "last_seen_at": "2026-12-30T22:22:39.916709"
+      "last_seen_at": "2026-12-31T22:47:09.019393"
     },
     {
       "id": 1213296,
@@ -1192,7 +1236,7 @@
       ],
       "posted_at": "2026-12-16T23:42:10",
       "first_seen_at": "2026-12-17T19:10:40.059526",
-      "last_seen_at": "2026-12-30T19:20:05.701873"
+      "last_seen_at": "2026-12-31T19:24:12.281991"
     },
     {
       "id": 1213888,
@@ -1240,7 +1284,7 @@
       ],
       "posted_at": "2026-12-16T17:10:27.930000",
       "first_seen_at": "2026-12-17T19:28:20.613668",
-      "last_seen_at": "2026-12-30T20:04:22.213842"
+      "last_seen_at": "2026-12-31T19:33:05.347496"
     },
     {
       "id": 1215028,
@@ -1355,7 +1399,7 @@
       ],
       "posted_at": "2026-12-15T23:41:10.215000",
       "first_seen_at": "2026-12-16T19:15:45.315966",
-      "last_seen_at": "2026-12-30T19:20:27.864423"
+      "last_seen_at": "2026-12-31T19:21:34.817423"
     },
     {
       "id": 1211827,
@@ -1407,7 +1451,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:52:58.716317",
-      "last_seen_at": "2026-12-30T20:28:50.430013"
+      "last_seen_at": "2026-12-31T20:24:56.678171"
     },
     {
       "id": 1210215,
@@ -1473,7 +1517,7 @@
       ],
       "posted_at": "2026-12-15T09:49:44",
       "first_seen_at": "2026-12-15T20:50:21.504749",
-      "last_seen_at": "2026-12-30T20:26:49.957655"
+      "last_seen_at": "2026-12-31T20:42:22.781848"
     },
     {
       "id": 1208246,
@@ -1519,7 +1563,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:44:30",
       "first_seen_at": "2026-12-14T21:38:43.256026",
-      "last_seen_at": "2026-12-30T21:42:25.652341"
+      "last_seen_at": "2026-12-31T22:06:49.572694"
     },
     {
       "id": 1208090,
@@ -1575,7 +1619,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-30T21:18:25.464871"
+      "last_seen_at": "2026-12-31T20:56:46.723257"
     },
     {
       "id": 1208087,
@@ -1637,7 +1681,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-30T21:18:25.464871"
+      "last_seen_at": "2026-12-31T20:56:46.723257"
     },
     {
       "id": 1208085,
@@ -1696,7 +1740,7 @@
       ],
       "posted_at": "2026-12-14T03:07:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-30T21:18:25.464871"
+      "last_seen_at": "2026-12-31T20:56:46.723257"
     },
     {
       "id": 1208083,
@@ -1753,7 +1797,7 @@
       ],
       "posted_at": "2026-12-14T03:05:00",
       "first_seen_at": "2026-12-14T21:20:51.041293",
-      "last_seen_at": "2026-12-30T21:18:25.464871"
+      "last_seen_at": "2026-12-31T20:56:46.723257"
     },
     {
       "id": 1206543,
@@ -1825,7 +1869,7 @@
       ],
       "posted_at": "2026-12-13T22:43:42.562000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     },
     {
       "id": 1206629,
@@ -1885,7 +1929,7 @@
       ],
       "posted_at": "2026-12-13T19:20:06.001000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1206627,
@@ -1945,7 +1989,7 @@
       ],
       "posted_at": "2026-12-13T19:19:58.284000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-30T19:23:50.754961"
+      "last_seen_at": "2026-12-31T19:24:04.868143"
     },
     {
       "id": 1208235,
@@ -2000,62 +2044,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:36:20.082887",
-      "last_seen_at": "2026-12-30T21:18:24.601962"
-    },
-    {
-      "id": 1208062,
-      "title": "品控 / 质检员（食品方向）",
-      "company": "成都百兴世纪人力资源管理有限公司",
-      "brand": "成都百兴世纪人力资源管理",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231371564598170804",
-      "status": "open",
-      "cities": [
-        "遂宁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "遂宁"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质检员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "机械类",
-        "机电技术教育",
-        "食品科学与工程类",
-        "食品质量与安全"
-      ],
-      "graduation_requirement": "在校生",
-      "major_requirement": "食品、生物化工、机械、机电等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4500,
-      "salary_max": 6000,
-      "skills": [
-        "检验标准",
-        "健康证"
-      ],
-      "posted_at": "2026-12-13T16:00:00",
-      "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-30T21:04:33.230334"
+      "last_seen_at": "2026-12-31T21:26:23.994247"
     },
     {
       "id": 1206463,
@@ -2112,7 +2101,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:08:54.305449",
-      "last_seen_at": "2026-12-30T19:02:41.853764"
+      "last_seen_at": "2026-12-31T19:02:59.706422"
     },
     {
       "id": 1203790,
@@ -2171,7 +2160,7 @@
       ],
       "posted_at": "2026-12-11T03:35:56",
       "first_seen_at": "2026-12-11T17:42:57.948189",
-      "last_seen_at": "2026-12-30T20:46:24.181595"
+      "last_seen_at": "2026-12-31T21:02:22.978071"
     },
     {
       "id": 1205082,
@@ -2215,7 +2204,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-30T20:23:17.605357"
+      "last_seen_at": "2026-12-31T21:12:41.969230"
     },
     {
       "id": 1203988,
@@ -2266,7 +2255,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:02:28.911840",
-      "last_seen_at": "2026-12-30T19:02:41.853764"
+      "last_seen_at": "2026-12-31T19:02:59.706422"
     },
     {
       "id": 1205734,
@@ -2333,7 +2322,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-30T21:46:43.202029"
+      "last_seen_at": "2026-12-31T22:12:37.979526"
     },
     {
       "id": 1205731,
@@ -2398,7 +2387,7 @@
       ],
       "posted_at": "2026-12-10T08:46:36",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-30T21:46:43.202029"
+      "last_seen_at": "2026-12-31T22:12:37.979526"
     },
     {
       "id": 1205736,
@@ -2464,7 +2453,7 @@
       ],
       "posted_at": "2026-12-10T08:46:14",
       "first_seen_at": "2026-12-12T01:06:58.132269",
-      "last_seen_at": "2026-12-30T21:46:43.202029"
+      "last_seen_at": "2026-12-31T22:12:37.979526"
     },
     {
       "id": 1201766,
@@ -2516,7 +2505,7 @@
       ],
       "posted_at": "2026-12-09T17:31:05.770000",
       "first_seen_at": "2026-12-10T19:13:57.496489",
-      "last_seen_at": "2026-12-30T19:13:12.845432"
+      "last_seen_at": "2026-12-31T19:15:23.661096"
     },
     {
       "id": 1200228,
@@ -2569,7 +2558,7 @@
       ],
       "posted_at": "2026-12-09T08:59:57",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-30T19:27:36.399289"
+      "last_seen_at": "2026-12-31T19:29:46.873576"
     },
     {
       "id": 1200230,
@@ -2627,7 +2616,7 @@
       ],
       "posted_at": "2026-12-09T08:56:27",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-30T19:27:36.399289"
+      "last_seen_at": "2026-12-31T19:29:46.873576"
     },
     {
       "id": 1200231,
@@ -2681,7 +2670,7 @@
       ],
       "posted_at": "2026-12-09T08:53:23",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-30T19:27:36.399289"
+      "last_seen_at": "2026-12-31T19:29:46.873576"
     },
     {
       "id": 1200232,
@@ -2733,7 +2722,7 @@
       ],
       "posted_at": "2026-12-09T08:31:33",
       "first_seen_at": "2026-12-09T20:28:37.685724",
-      "last_seen_at": "2026-12-30T19:27:36.399289"
+      "last_seen_at": "2026-12-31T19:29:46.873576"
     },
     {
       "id": 1199231,
@@ -2779,7 +2768,7 @@
       "skills": [],
       "posted_at": "2026-12-09T08:01:13",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-30T19:28:47.236876"
+      "last_seen_at": "2026-12-31T20:04:20.949176"
     },
     {
       "id": 1201284,
@@ -2837,7 +2826,7 @@
       ],
       "posted_at": "2026-12-09T02:47:56",
       "first_seen_at": "2026-12-09T21:50:06.812354",
-      "last_seen_at": "2026-12-30T20:33:41.713217"
+      "last_seen_at": "2026-12-31T22:16:42.873916"
     },
     {
       "id": 1197551,
@@ -2891,7 +2880,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-30T20:41:40.126607"
+      "last_seen_at": "2026-12-31T23:22:34.824788"
     },
     {
       "id": 1194257,
@@ -2944,7 +2933,7 @@
       ],
       "posted_at": "2026-12-07T09:08:29",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-30T19:05:18.994017"
+      "last_seen_at": "2026-12-31T19:10:08.246127"
     },
     {
       "id": 1197553,
@@ -2996,7 +2985,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-30T20:41:40.126607"
+      "last_seen_at": "2026-12-31T23:22:34.824788"
     },
     {
       "id": 1194259,
@@ -3048,7 +3037,7 @@
       ],
       "posted_at": "2026-12-07T08:51:01",
       "first_seen_at": "2026-12-07T19:02:38.550738",
-      "last_seen_at": "2026-12-30T19:05:18.994017"
+      "last_seen_at": "2026-12-31T19:10:08.246127"
     },
     {
       "id": 1197554,
@@ -3104,7 +3093,7 @@
       ],
       "posted_at": "2026-12-07T08:50:11",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-30T20:41:40.126607"
+      "last_seen_at": "2026-12-31T23:22:34.824788"
     },
     {
       "id": 1197736,
@@ -3154,7 +3143,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:18:43",
       "first_seen_at": "2026-12-08T20:16:08.099916",
-      "last_seen_at": "2026-12-30T21:24:04.344083"
+      "last_seen_at": "2027-01-01T00:51:29.589488"
     },
     {
       "id": 1191832,
@@ -3219,123 +3208,7 @@
       ],
       "posted_at": "2026-12-03T22:31:18.902000",
       "first_seen_at": "2026-12-04T19:07:13.533825",
-      "last_seen_at": "2026-12-30T19:16:41.243905"
-    },
-    {
-      "id": 1191386,
-      "title": "材料与失效分析助理工程师实习生（2027届）(J10558)",
-      "company": "深圳市章阁仪器有限公司",
-      "brand": "深圳市章阁仪器",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://swaysure.zhiye.com/intern/detail?jobAdId=f99f5769-d4db-4169-bfea-bc1f6ae8616f",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "失效分析工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "物理学类",
-        "材料类",
-        "材料物理",
-        "微电子科学与工程"
-      ],
-      "graduation_requirement": "材料与失效分析助理工程师实习生（2027届）",
-      "major_requirement": "物理、材料、微电子等相关理工科专业，大专及以上学历优先",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "FIB，TEM/EDS，纳米探针，SEM/EDS等机台的其中一种",
-        "失效分析流程及常用分析方法",
-        "英语读写能力",
-        "电子元器件的特性及失效模式"
-      ],
-      "posted_at": "2026-12-02T03:40:48",
-      "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-30T22:22:39.916709"
-    },
-    {
-      "id": 1191382,
-      "title": "出货品质管理助理实习生（2027届）(J10492)",
-      "company": "深圳市章阁仪器有限公司",
-      "brand": "深圳市章阁仪器",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://swaysure.zhiye.com/intern/detail?jobAdId=d79ba84d-b591-438d-b54e-2012c6cea6bf",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": "质检员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "物理学类",
-        "集成电路设计与集成系统"
-      ],
-      "graduation_requirement": "出货品质管理助理实习生（2027届）(J10492)",
-      "major_requirement": "大专及以上学历，集成电路/物理/电子/品质相关专业优先，熟悉电脑办公软件使用和简单的英语单词",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "电脑办公软件使用",
-        "简单的英语单词"
-      ],
-      "posted_at": "2026-12-02T03:40:48",
-      "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-30T22:22:39.916709"
+      "last_seen_at": "2026-12-31T19:23:08.141415"
     }
   ]
 }

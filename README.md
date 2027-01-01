@@ -1,8 +1,8 @@
 # 2027 质量安全实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的质量安全方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **60** 个，每天自动更新。
+最近 30 天企业官网新发布的质量安全方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **58** 个，每天自动更新。
 
-最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>60</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_internship">锦鲤求职 · 质量安全实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>58</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_internship">锦鲤求职 · 质量安全实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/manufacturing.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_quality-safety_internship">
@@ -31,21 +31,21 @@
 ## 目录
 
 - [质量管理/测试工程师](#质量管理测试工程师)（29）
-- [质检员](#质检员)（12）
+- [质检员](#质检员)（10）
 - [可靠度工程师](#可靠度工程师)（4）
+- [汽车质量工程师](#汽车质量工程师)（3）
 - [体系工程师](#体系工程师)（3）
 - [产品认证工程师](#产品认证工程师)（2）
-- [汽车质量工程师](#汽车质量工程师)（2）
 - [生产安全员](#生产安全员)（2）
-- [失效分析工程师](#失效分析工程师)（2）
+- [失效分析工程师](#失效分析工程师)（1）
 - [其他](#其他)（4）
 
 ## 质量管理/测试工程师
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **小米** | **[质量工程师-实习-2027届](https://jinliqiuzhi.com/jobs/1233195.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 南京 | 2026-12-30 | — |
 | **安徽均胜汽车** | **[【Intern】系统测试实习生](https://jinliqiuzhi.com/jobs/1229921.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-29 | — |
-| **Beijing Century Joyo Information Technology Co., Ltd. Shenzhen Branch** | **[质量工程实习生（供应商质量管理，深圳，2027实习）](https://jinliqiuzhi.com/jobs/1230079.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-29 | — |
 | **卓胜微** | **[芯片测试工程师（27、28届）](https://jinliqiuzhi.com/jobs/1225069.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡 | 2026-12-24 | — |
 | **SGS中国** | **[实验室助理实习生](https://jinliqiuzhi.com/jobs/1224453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 广州 | 2026-12-24 | — |
 | **ABB** | **[最终检验工程师（实习生）](https://jinliqiuzhi.com/jobs/1222562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E9%87%8F%E7%AE%A1%E7%90%86%2F%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-23 | — |
@@ -87,9 +87,7 @@
 | ↳ | **[IQC实习生](https://jinliqiuzhi.com/jobs/1219900.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 台州 | 2026-12-22 | — |
 | **礼来** | **[Quality Intern](https://jinliqiuzhi.com/jobs/1215028.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 苏州 | 2026-12-17 | — |
 | **法雷奥新能源汽车** | **[质量技术员实习生](https://jinliqiuzhi.com/jobs/1208090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 深圳 | 2026-12-14 | — |
-| **成都百兴世纪人力资源管理** | **[品控 / 质检员（食品方向）](https://jinliqiuzhi.com/jobs/1208062.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 遂宁 | 2026-12-14 | — |
 | **上海建科检验检测认证** | **[人防助理实习生](https://jinliqiuzhi.com/jobs/1201766.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 上海 | 2026-12-10 | — |
-| **深圳市章阁仪器** | **[出货品质管理助理实习生（2027届）(J10492)](https://jinliqiuzhi.com/jobs/1191382.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E8%B4%A8%E6%A3%80%E5%91%98)** | 深圳 | 2026-12-02 | — |
 
 ## 可靠度工程师
 
@@ -99,6 +97,14 @@
 | **Apple** | **[Reliability Engineer Intern](https://jinliqiuzhi.com/jobs/1213888.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-17 | — |
 | **远景能源** | **[实习生-机理测试岗](https://jinliqiuzhi.com/jobs/1200230.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 无锡 | 2026-12-09 | — |
 | **字节跳动** | **[可靠性实习生（存算与AI） - 芯片研发](https://jinliqiuzhi.com/jobs/1191832.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E5%8F%AF%E9%9D%A0%E5%BA%A6%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-04 | — |
+
+## 汽车质量工程师
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **法雷奥市光车灯** | **[项目质量实习生](https://jinliqiuzhi.com/jobs/1234051.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 武汉 | 2026-12-31 | — |
+| **安徽均胜汽车** | **[【Intern】供应商质量管理实习生](https://jinliqiuzhi.com/jobs/1218090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-21 | — |
+| **法雷奥新能源汽车** | **[项目质量实习生](https://jinliqiuzhi.com/jobs/1208087.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-14 | — |
 
 ## 体系工程师
 
@@ -115,13 +121,6 @@
 | **希音** | **[合规实习生](https://jinliqiuzhi.com/jobs/1222404.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-23 | — |
 | **东风汽车** | **[商企-法规认证实习生](https://jinliqiuzhi.com/jobs/1199231.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E4%BA%A7%E5%93%81%E8%AE%A4%E8%AF%81%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-09 | — |
 
-## 汽车质量工程师
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **安徽均胜汽车** | **[【Intern】供应商质量管理实习生](https://jinliqiuzhi.com/jobs/1218090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-21 | — |
-| **法雷奥新能源汽车** | **[项目质量实习生](https://jinliqiuzhi.com/jobs/1208087.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E6%B1%BD%E8%BD%A6%E8%B4%A8%E9%87%8F%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-14 | — |
-
 ## 生产安全员
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -134,7 +133,6 @@
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **超聚变** | **[硬件维护工程师](https://jinliqiuzhi.com/jobs/1205082.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | — | 2026-12-11 | — |
-| **深圳市章阁仪器** | **[材料与失效分析助理工程师实习生（2027届）(J10558)](https://jinliqiuzhi.com/jobs/1191386.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_quality-safety_internship&utm_content=%E5%A4%B1%E6%95%88%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-12-02 | — |
 
 ## 其他
 
